@@ -6,46 +6,72 @@ title: Eliminación de datos — La Arepera
 
 # Eliminación de datos — La Arepera
 
-Última actualización: 22 de octubre de 2026.
+Última actualización: 7 de diciembre de 2026.
 
-> La Arepera no tiene cuentas propias ni servidores: tu progreso vive solo en tu dispositivo. Nosotros no guardamos datos tuyos que podamos borrar.
+> La Arepera no tiene cuentas propias ni servidores propios de usuario. Tu progreso se guarda en tu dispositivo y, si decidiste iniciar sesión, en Google Play Games Services (Android) o Apple Game Center / iCloud Saved Games (iOS).
 
-## Borrar tu progreso
+## 1. Borrar datos locales del dispositivo
 
-- **Android:** Ajustes → Apps → La Arepera → Almacenamiento → Borrar almacenamiento, o desinstala el juego.
-- **iPhone y iPad:** mantén pulsado el ícono de La Arepera → Eliminar app.
+- **Cerrar sesión (opcional):** si iniciaste sesión en los servicios de juego, cierra sesión desde los ajustes dentro del juego para desvincular tu dispositivo antes de borrar datos locales.
+- **Android:** ve a **Ajustes → Aplicaciones → La Arepera → Almacenamiento → Borrar almacenamiento** (o desinstala el juego).
+- **iOS (iPhone y iPad):** mantén pulsado el ícono de **La Arepera → Eliminar app**.
 
-Se borran el dinero, los niveles, las construcciones, las mejoras, los empleados y los ajustes.
+Esto elimina del dispositivo el progreso local (`Preferences`), ajustes de sonido/música/vibración y tokens locales de compras pendientes.
 
-## Logros y puntajes
+## 2. Borrar guardado en la nube y logros de Google Play Games (Android)
 
-Si iniciaste sesión, tus logros y puntajes están en Google Play Juegos (Android) o Game Center (Apple). Bórralos desde la configuración de esos servicios: en Google, en la app Google Play Juegos o en [myaccount.google.com](https://myaccount.google.com/); en Apple, en Ajustes → Game Center.
+1. Abre la app **Google Play Juegos** o entra a [myaccount.google.com](https://myaccount.google.com/).
+2. Accede a **Configuración → Tus datos → Borrar cuenta y datos de Play Juegos**.
+3. Selecciona **La Arepera** (o borra los datos del perfil de Play Juegos si deseas eliminar todos los juegos) y confirma.
+
+## 3. Borrar guardado en la nube de iCloud y logros de Game Center (iOS)
+
+- **iCloud Saved Games:** ve a **Ajustes → Cuenta de Apple → iCloud → Gestionar almacenamiento** (o **Almacenamiento de iCloud**), busca **La Arepera** y toca **Eliminar datos de iCloud**.
+- **Apple Game Center:** ve a **Ajustes → Game Center** para administrar tu perfil o eliminar datos y puntuaciones asociadas desde tu cuenta de Apple.
+
+## 4. Datos de publicidad y diagnóstico
+
+- Para restablecer o limitar el identificador de publicidad de **Google AdMob**: en Android ve a **Ajustes → Google → Anuncios**; en iOS ve a **Ajustes → Privacidad y seguridad → Rastreo**.
+- Los datos técnicos agregados o anónimos de **Firebase** (Analytics y Crashlytics) no se vinculan a una cuenta propia de Arcaelas Insiders, LLC.
 
 ## ¿Necesitas ayuda?
 
-Escríbenos a [miguel.guevara@arcaelas.com](mailto:miguel.guevara@arcaelas.com) · [arko.arcaelas.com](https://arko.arcaelas.com/).
+Si tienes problemas para eliminar tus datos o necesitas asistencia adicional, escríbenos a [com.arcaelas.arepera@arcaelas.com](mailto:com.arcaelas.arepera@arcaelas.com).
 
 ---
 
-# Data deletion — La Arepera
+# Data Deletion — La Arepera
 
-Last updated: October 22, 2026.
+Last updated: December 7, 2026.
 
-> La Arepera has no accounts of its own and no servers: your progress lives only on your device. We keep no data of yours that we could delete.
+> La Arepera has no proprietary user accounts or proprietary user servers. Your progress is stored on your device and, if you chose to sign in, in Google Play Games Services (Android) or Apple Game Center / iCloud Saved Games (iOS).
 
-## Delete your progress
+## 1. Delete local device storage
 
-- **Android:** Settings → Apps → La Arepera → Storage → Clear storage, or uninstall the game.
-- **iPhone and iPad:** long-press the La Arepera icon → Remove App.
+- **Sign out (optional):** if you signed in to game services, sign out in the in-game settings before clearing local storage.
+- **Android:** go to **Settings → Apps → La Arepera → Storage → Clear storage** (or uninstall the game).
+- **iOS (iPhone and iPad):** press and hold the **La Arepera** icon → **Remove App**.
 
-This erases money, levels, buildings, upgrades, employees and settings.
+This erases local progress (`Preferences`), sound/music/vibration settings, and local pending purchase tokens from your device.
 
-## Achievements and scores
+## 2. Delete Google Play Games cloud save and achievements (Android)
 
-If you signed in, your achievements and scores are stored in Google Play Games (Android) or Game Center (Apple). Delete them from those services: on Google, in the Google Play Games app or at [myaccount.google.com](https://myaccount.google.com/); on Apple, in Settings → Game Center.
+1. Open the **Google Play Games** app or go to [myaccount.google.com](https://myaccount.google.com/).
+2. Go to **Settings → Your data → Delete Play Games account & data**.
+3. Select **La Arepera** (or delete your Play Games profile data) and confirm.
+
+## 3. Delete iCloud Saved Games and Game Center data (iOS)
+
+- **iCloud Saved Games:** go to **Settings → Apple Account → iCloud → Manage Storage**, select **La Arepera**, and tap **Delete Data from iCloud**.
+- **Apple Game Center:** go to **Settings → Game Center** to manage your profile or remove associated scores and data through your Apple Account.
+
+## 4. Advertising and diagnostics data
+
+- To reset or limit your advertising identifier for **Google AdMob**: on Android go to **Settings → Google → Ads**; on iOS go to **Settings → Privacy & Security → Tracking**.
+- Aggregated or technical **Firebase** (Analytics and Crashlytics) diagnostics are not tied to a proprietary Arcaelas Insiders, LLC account.
 
 ## Need help?
 
-Email us at [miguel.guevara@arcaelas.com](mailto:miguel.guevara@arcaelas.com) · [arko.arcaelas.com](https://arko.arcaelas.com/).
+If you need assistance deleting your data or have any questions, email us at [com.arcaelas.arepera@arcaelas.com](mailto:com.arcaelas.arepera@arcaelas.com).
 
 © 2026 Arcaelas Insiders, LLC
