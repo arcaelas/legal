@@ -6,68 +6,81 @@ title: Política de Privacidad — La Arepera
 
 # Política de Privacidad — La Arepera
 
-Vigente desde el 23 de noviembre de 2026.
+Vigente desde el 7 de diciembre de 2026.
 
-> **TL;DR:** La Arepera es gratuita y no tiene compras dentro de la app. Puedes ver, solo si tú lo pides, videos publicitarios a cambio de diamantes: los sirve Google AdMob, que en Android usa el identificador de publicidad de tu dispositivo. El juego no pide cuenta propia ni tiene servidores propios, y tu progreso queda en tu dispositivo. Para ayudarnos a mejorarlo, el juego envía estadísticas de uso a Google Analytics para Firebase e informes de fallos a Firebase Crashlytics, y descarga ajustes del juego de Firebase Remote Config. Si inicias sesión en Google Play Juegos o Game Center, tus logros y puntajes se guardan en esos servicios.
+> **TL;DR:** La Arepera es un juego gratuito con compras integradas opcionales de paquetes de diamantes y videos publicitarios con recompensa opcionales servidos por Google AdMob en Android y iOS. Usamos Firebase (Analytics, Crashlytics y Remote Config) para estabilidad, diagnóstico de fallos y configuración dinámica de recompensas. Si decides iniciar sesión en Google Play Juegos o Apple Game Center / iCloud, tu progreso, logros y puntajes se sincronizan en esos servicios; también puedes jugar sin iniciar sesión usando solo el almacenamiento local de tu dispositivo.
 
 ## Quiénes somos
 
-La Arepera (paquete `com.arcaelas.arepera`) es un juego móvil gratuito desarrollado por Arcaelas Insiders, LLC. Esta política describe cómo se manejan los datos cuando juegas en tu dispositivo.
+La Arepera (paquete `com.arcaelas.arepera`) es un juego móvil gratuito publicado exclusivamente por **Arcaelas Insiders, LLC** (Florida, Estados Unidos). Esta política describe cómo se recopilan, usan y protegen los datos cuando juegas en Android o iOS.
 
-## Qué datos recopilamos
+## Qué datos recopilamos y qué servicios usamos
 
-No tenemos servidores propios ni pedimos registro, y nunca te pedimos tu nombre, correo o teléfono. El juego envía estadísticas de uso a Google Analytics para Firebase e informes de fallos a Firebase Crashlytics, como se describe abajo. El juego no vende nada. Los terceros que pueden recibir información son Google y Apple, si inicias sesión en sus servicios de juego, y Google, con Firebase y Google AdMob, para las estadísticas de uso, los informes de fallos, los ajustes remotos y los videos publicitarios que se describen abajo.
+Arcaelas Insiders, LLC no opera servidores propios de cuentas de usuario ni solicita registro propio. Para el funcionamiento del juego, la entrega de compras, los anuncios opcionales, la analítica y el guardado en la nube, utilizamos los siguientes servicios de terceros:
 
-## Datos que guarda el juego en tu dispositivo
+### 1. Compras integradas (Google Play Billing y Apple StoreKit)
 
-- Tu progreso: dinero, nivel y construcciones de cada local, mejoras, empleados contratados y sus niveles.
-- Tus ajustes: sonido, música, vibración e idioma.
-- Cuántos videos publicitarios viste hoy, para respetar el máximo diario.
-- Los logros y puntajes pendientes de enviar cuando no hay conexión.
+El juego ofrece paquetes consumibles opcionales de diamantes (`diamonds_50` de 50 diamantes, `diamonds_100` de 100 diamantes y `diamonds_300` de 300 diamantes).
 
-Estos datos viven en el almacenamiento de la aplicación dentro de tu dispositivo y no salen de él.
+- Todas las compras de bienes digitales se procesan exclusivamente a través de **Google Play Billing** en Android y **Apple StoreKit** en iOS. No se utiliza Apple Pay ni Google Pay de forma directa para bienes digitales.
+- Arcaelas Insiders, LLC nunca recibe ni almacena datos de tarjetas bancarias ni información financiera de pago.
+- El juego guarda localmente en tu dispositivo los tokens de compra necesarios únicamente para garantizar la entrega idempotente de los diamantes adquiridos (por ejemplo, para completar una entrega pendiente y evitar acreditaciones duplicadas).
 
-## Google Play Juegos y Game Center
+### 2. Anuncios con recompensa (Google AdMob, Google UMP y Apple ATT)
 
-Si inicias sesión, en Android el juego usa Google Play Juegos y en iPhone Game Center de Apple para guardar tus logros y mostrar tus puntajes en las tablas: arepas vendidas, dinero ganado y nivel más alto. Esos servicios reciben tu identificador de jugador, tu nombre de jugador, tus logros y tus puntajes, y su tratamiento se rige por la [política de privacidad de Google](https://policies.google.com/privacy?hl=es) y la [de Apple](https://www.apple.com/legal/privacy/es/). Puedes jugar sin iniciar sesión.
+Tanto en Android como en iOS, el juego ofrece videos publicitarios con recompensa opcionales e iniciados únicamente por el usuario (por ejemplo, al tocar la opción correspondiente para obtener diamantes). Nunca se muestran anuncios intersticiales ni forzados sin tu solicitud.
 
-## Anuncios
+- Los anuncios son servidos por **Google AdMob**. Para mostrarlos, limitar su frecuencia, medir su rendimiento y prevenir el fraude, Google puede recopilar y tratar el identificador de publicidad del dispositivo, la dirección IP (de la cual se deriva una ubicación aproximada), datos del dispositivo y de la aplicación (modelo, sistema operativo, idioma, diagnósticos) e interacciones con los anuncios.
+- Donde la ley lo exige, el juego solicita tu consentimiento previo mediante el formulario **Google UMP (User Messaging Platform)** antes de cargar anuncios.
+- En iOS, antes de solicitar anuncios personalizados, el juego muestra el aviso de autorización **Apple App Tracking Transparency (ATT)**. Puedes rechazar el seguimiento en ATT y seguir jugando normalmente; en ese caso, o si limitas el seguimiento desde los ajustes del sistema, solo se mostrarán anuncios no personalizados (si hubiera disponibilidad) o podrás seguir jugando sin ver anuncios personalizados.
+- Puedes restablecer o limitar el identificador de publicidad en cualquier momento desde los ajustes de tu dispositivo (en Android: Ajustes → Google → Anuncios; en iOS: Ajustes → Privacidad y seguridad → Rastreo).
+- El tratamiento de Google se rige por la [Política de Privacidad de Google](https://policies.google.com/privacy?hl=es) y [Cómo usa Google la información de las apps que usan sus servicios](https://policies.google.com/technologies/partner-sites?hl=es).
 
-El juego ofrece videos publicitarios con recompensa: aparecen únicamente cuando tocas el «+» de los diamantes y aceptas ver uno, y al terminarlo recibes diamantes del juego. Nunca se muestran solos, y hay un máximo de videos por día que se muestra junto al «+».
+### 3. Analítica, diagnóstico y configuración remota (Firebase)
 
-Los anuncios los sirve [Google AdMob](https://admob.google.com/). Para mostrarlos, limitar su frecuencia, medirlos y prevenir el fraude, Google puede recopilar y usar el identificador de publicidad de tu dispositivo, tu dirección IP (de la que se deriva una ubicación aproximada), datos del dispositivo y de la app (modelo, sistema operativo, idioma, diagnósticos) y tu interacción con los anuncios. Según tus ajustes, puede usarlos para mostrarte anuncios personalizados. Nosotros no recibimos esos datos. Ese tratamiento se rige por la [política de privacidad de Google](https://policies.google.com/privacy?hl=es) y se explica en [Cómo usa Google la información de las apps que usan sus servicios](https://policies.google.com/technologies/partner-sites?hl=es).
+Utilizamos servicios de **Firebase** (Google LLC) para mantener y mejorar la estabilidad del juego:
 
-En iPhone el juego no pide permiso para rastrearte, así que no accede al identificador de publicidad de Apple (IDFA).
+- **Firebase Analytics:** registra eventos agregados de uso y jugabilidad para comprender el rendimiento general de la aplicación.
+- **Firebase Crashlytics:** recopila informes técnicos de errores y cierres inesperados (trazas de pila, modelo de dispositivo, versión del sistema operativo y estado de la app en el momento del fallo) para diagnosticar y corregir problemas.
+- **Firebase Remote Config:** descarga parámetros de configuración remota, como límites dinámicos de recompensas, sin recopilar datos personales identificables.
 
-Donde la ley lo exige, el juego te pide tu consentimiento antes de solicitar anuncios, con el formulario de Google, y puedes cambiar tu elección cuando quieras en Ajustes → Privacidad de anuncios dentro del juego. En cualquier momento puedes restablecer o eliminar tu identificador de publicidad y desactivar los anuncios personalizados en los ajustes de Android (Ajustes → Google → Anuncios).
+### 4. Guardado en la nube y servicios de juego (Google Play Juegos y Apple Game Center / iCloud)
 
-## Estadísticas de uso
+El inicio de sesión es completamente opcional. Si decides iniciar sesión:
 
-Para saber cómo se juega y mejorar el juego, usamos [Google Analytics para Firebase](https://firebase.google.com/products/analytics). Recopila tu interacción con el juego (sesiones y su duración, niveles alcanzados y compras en la tienda del juego), un identificador de la instalación, en Android el identificador de publicidad de tu dispositivo, y datos del dispositivo y de la app (modelo, sistema operativo, idioma y país aproximado). Solo usamos esa información para análisis, en informes agregados: no la vendemos, no la compartimos y no la usamos para mostrarte anuncios. Ese tratamiento lo hace Google según su [política de privacidad](https://policies.google.com/privacy?hl=es).
+- **Android:** **Google Play Games Services** sincroniza tu progreso en la nube, logros y tablas de clasificación.
+- **iOS:** **Apple Game Center** sincroniza tus logros y tablas de clasificación, y **iCloud Saved Games** sincroniza tu progreso en la nube.
 
-## Informes de fallos
+Esos servicios reciben tu identificador de jugador, nombre público de jugador, progreso, logros y puntajes bajo la [Política de Privacidad de Google](https://policies.google.com/privacy?hl=es) y la [Política de Privacidad de Apple](https://www.apple.com/legal/privacy/es/). Si prefieres no iniciar sesión, el juego funciona en modo local sin conexión guardando tu progreso únicamente en el almacenamiento local del dispositivo (`Preferences`).
 
-Si el juego se cierra por un error, envía un informe a [Firebase Crashlytics](https://firebase.google.com/products/crashlytics): el error y dónde ocurrió en el código, el modelo del dispositivo, la versión del sistema operativo y del juego, la fecha y hora, y un identificador de la instalación. Solo lo usamos para encontrar y corregir errores. Crashlytics conserva los informes 90 días.
+## Datos almacenados localmente en tu dispositivo
 
-## Ajustes remotos
+El juego guarda en el almacenamiento local de la aplicación (`Preferences`):
 
-El juego descarga de [Firebase Remote Config](https://firebase.google.com/products/remote-config) algunos ajustes del juego, como cuántos videos con recompensa puedes ver al día, para cambiarlos sin publicar otra versión. Para eso Google usa un identificador de la instalación.
+- Tu progreso de partida: dinero, nivel, construcciones de cada local, mejoras, empleados contratados y sus niveles.
+- Tus ajustes de sonido, música y vibración.
+- Tokens locales de compras integradas para entrega idempotente.
+- Logros y puntajes pendientes de sincronizar cuando juegas sin conexión.
 
 ## Permisos del sistema
 
-En Android, el juego usa permisos que no requieren tu confirmación: Internet y estado de la red, para conectar con Google Play Juegos, enviar las estadísticas de uso y los informes de fallos, descargar los ajustes remotos y cargar los anuncios; el identificador de publicidad y los servicios de publicidad de Android, que usa Google AdMob; y vibración. No accede a tus contactos, fotos, cámara, micrófono ni ubicación precisa. En iPhone no pide permisos. El juego funciona igual sin conexión, salvo los videos publicitarios.
+- **Internet y estado de la red:** para compras integradas, anuncios opcionales, analítica/diagnóstico con Firebase y sincronización opcional en la nube.
+- **Identificador de publicidad / Rastreo (ATT en iOS):** únicamente para anuncios con recompensa opcionales de Google AdMob, sujeto a tu consentimiento mediante Google UMP y/o Apple ATT.
+- **Vibración:** para retroalimentación háptica durante el juego.
+
+El juego no accede a contactos, fotos, cámara, micrófono ni ubicación precisa.
 
 ## Compartición con terceros
 
-No vendemos datos ni los compartimos por nuestra cuenta. Los terceros que reciben información son Google (Google Play Juegos, si inicias sesión; Google Analytics para Firebase, Firebase Crashlytics y Firebase Remote Config, para las estadísticas de uso, los informes de fallos y los ajustes remotos; y Google AdMob, para los anuncios) y Apple (Game Center, si inicias sesión), como se describe arriba.
+Arcaelas Insiders, LLC no vende datos personales. Los datos técnicos o de juego mencionados se comparten únicamente con los proveedores necesarios para operar dichas funciones: Google LLC (Google Play Billing, Google Play Games Services, Google AdMob / UMP y Firebase) y Apple Inc. (Apple StoreKit, Game Center e iCloud).
 
-## Retención y eliminación
+## Retención y eliminación de datos
 
-Mientras el juego esté instalado, tu progreso queda en el dispositivo. Para borrarlo, borra los datos de la app desde los ajustes del sistema o desinstálala. Para borrar tus logros y puntajes, usa las opciones de Google Play Juegos o de Game Center. Google Analytics conserva las estadísticas de uso dos meses y Crashlytics los informes de fallos 90 días, y luego los eliminan; si borras los datos de la app o la desinstalas, la nueva instalación tendrá otro identificador. Los datos de publicidad los trata Google según su política: puedes restablecer o eliminar tu identificador de publicidad en los ajustes de Android. Más detalles en la [página de eliminación de datos](../deletion/).
+Tu progreso local permanece en tu dispositivo mientras la app esté instalada. Puedes eliminar tanto los datos locales como los datos sincronizados en Google Play Juegos o Apple Game Center / iCloud siguiendo las instrucciones detalladas en la [página de eliminación de datos](../deletion/).
 
 ## Menores de edad
 
-El juego es apto para todas las edades, pero no está dirigido a menores de 13 años. No pedimos datos personales a nadie; las estadísticas de uso, los informes de fallos y los anuncios los trata Google como se describe arriba.
+El juego es apto para todo público, pero no está dirigido a menores de 13 años. Arcaelas Insiders, LLC no recopila deliberadamente datos personales de menores de edad.
 
 ## Cambios a esta política
 
@@ -79,78 +92,91 @@ El uso del juego también se rige por los [Términos y Condiciones](../terms/).
 
 ## Contacto
 
-Para cualquier pregunta sobre esta política: [miguel.guevara@arcaelas.com](mailto:miguel.guevara@arcaelas.com) · [arko.arcaelas.com](https://arko.arcaelas.com/).
+Para cualquier consulta sobre privacidad: [com.arcaelas.arepera@arcaelas.com](mailto:com.arcaelas.arepera@arcaelas.com).
 
 ---
 
 # Privacy Policy — La Arepera
 
-Effective November 23, 2026.
+Effective December 7, 2026.
 
-> **TL;DR:** La Arepera is free and has no in-app purchases. You can watch, only when you ask for it, video ads in exchange for diamonds: they are served by Google AdMob, which on Android uses your device's advertising ID. The game has no account of its own and no servers of its own, and your progress stays on your device. To help us improve it, the game sends usage statistics to Google Analytics for Firebase and crash reports to Firebase Crashlytics, and downloads game settings from Firebase Remote Config. If you sign in to Google Play Games or Game Center, your achievements and scores are stored in those services.
+> **TL;DR:** La Arepera is a free-to-play mobile game with optional diamond pack in-app purchases and optional user-initiated rewarded video ads served by Google AdMob on Android and iOS. We use Firebase (Analytics, Crashlytics, and Remote Config) for stability, crash diagnostics, and dynamic reward limits. If you choose to sign in to Google Play Games Services or Apple Game Center / iCloud, your progress, achievements, and scores sync with those services; you can also play without signing in using local-only storage on your device.
 
 ## Who we are
 
-La Arepera (package `com.arcaelas.arepera`) is a free mobile game developed by Arcaelas Insiders, LLC. This policy describes how data is handled when you play on your device.
+La Arepera (package `com.arcaelas.arepera`) is a free-to-play mobile game published exclusively by **Arcaelas Insiders, LLC** (Florida, United States). This policy explains how data is collected, used, and protected when you play on Android or iOS.
 
-## What data we collect
+## What data we collect and services we use
 
-We have no servers of our own, we don't ask you to register and we never ask for your name, email or phone number. The game sends usage statistics to Google Analytics for Firebase and crash reports to Firebase Crashlytics, as described below. The game sells nothing. The third parties that may receive information are Google and Apple, if you sign in to their game services, and Google, through Firebase and Google AdMob, for the usage statistics, crash reports, remote settings and video ads described below.
+Arcaelas Insiders, LLC does not operate proprietary user-account servers and does not require you to register a proprietary account. To run the game, deliver purchases, serve optional ads, collect diagnostics, and support cloud saves, we use the following third-party services:
 
-## Data the game stores on your device
+### 1. In-app purchases (Google Play Billing and Apple StoreKit)
 
-- Your progress: money, level and buildings of each shop, upgrades, hired employees and their levels.
-- Your settings: sound, music, vibration and language.
-- How many video ads you watched today, to respect the daily maximum.
-- Achievements and scores waiting to be sent when there is no connection.
+The game offers optional consumable diamond packs (`diamonds_50` for 50 diamonds, `diamonds_100` for 100 diamonds, and `diamonds_300` for 300 diamonds).
 
-This data lives in the app's storage on your device and never leaves it.
+- All digital goods purchases are processed exclusively through **Google Play Billing** on Android and **Apple StoreKit** on iOS. Apple Pay and Google Pay are not used directly for digital goods.
+- Arcaelas Insiders, LLC never receives or stores payment card details or financial payment credentials.
+- The game stores local purchase tokens on your device solely for idempotent delivery of purchased diamonds (to complete pending deliveries and prevent duplicate grants).
 
-## Google Play Games and Game Center
+### 2. Rewarded video ads (Google AdMob, Google UMP, and Apple ATT)
 
-If you sign in, the game uses Google Play Games on Android and Apple Game Center on iPhone to store your achievements and show your scores on the leaderboards: arepas sold, money earned and highest level. Those services receive your player ID, player name, achievements and scores, under [Google's privacy policy](https://policies.google.com/privacy) and [Apple's](https://www.apple.com/legal/privacy/). You can play without signing in.
+On both Android and iOS, the game offers optional, user-initiated rewarded video ads (shown only when you choose to watch an ad in exchange for in-game diamonds). No forced or unprompted interstitial ads are displayed.
 
-## Ads
+- Ads are served by **Google AdMob**. To serve ads, cap frequency, measure performance, and prevent fraud, Google may collect and process your device advertising identifier, IP address (used to infer approximate location), device and app metadata (model, operating system, language, diagnostics), and ad interactions.
+- Where legally required, the game requests your consent through **Google UMP (User Messaging Platform)** before requesting ads.
+- On iOS, before requesting personalized ads, the game presents the **Apple App Tracking Transparency (ATT)** authorization prompt. You may decline ATT tracking and continue playing normally; if you decline or restrict tracking in system settings, only non-personalized ads may be shown when available, or you may play without personalized ads.
+- You can reset or limit ad tracking at any time in your device settings (Android: Settings → Google → Ads; iOS: Settings → Privacy & Security → Tracking).
+- Google's processing is governed by [Google's Privacy Policy](https://policies.google.com/privacy) and [How Google uses information from sites or apps that use our services](https://policies.google.com/technologies/partner-sites).
 
-The game offers rewarded video ads: they appear only when you tap the “+” next to your diamonds and agree to watch one, and when it ends you receive in-game diamonds. They are never shown on their own, and there is a daily maximum shown next to the “+”.
+### 3. Analytics, diagnostics, and remote configuration (Firebase)
 
-The ads are served by [Google AdMob](https://admob.google.com/). To show them, cap their frequency, measure them and prevent fraud, Google may collect and use your device's advertising ID, your IP address (from which an approximate location is derived), device and app data (model, operating system, language, diagnostics) and your interaction with the ads. Depending on your settings, it may use them to show you personalized ads. We do not receive that data. That processing is governed by [Google's privacy policy](https://policies.google.com/privacy) and explained in [How Google uses information from apps that use its services](https://policies.google.com/technologies/partner-sites).
+We use **Firebase** services (Google LLC) to maintain and improve game stability:
 
-On iPhone the game does not ask for permission to track you, so it does not access Apple's advertising identifier (IDFA).
+- **Firebase Analytics:** records aggregated usage and gameplay events to understand overall app performance.
+- **Firebase Crashlytics:** collects technical crash reports (stack traces, device model, OS version, and app state at the time of a crash) to diagnose and fix errors.
+- **Firebase Remote Config:** fetches remote configuration parameters, such as dynamic reward limits, without collecting personally identifiable information.
 
-Where the law requires it, the game asks for your consent before requesting ads, with Google's form, and you can change your choice at any time in Settings → Ad privacy inside the game. At any time you can reset or delete your advertising ID and turn off personalized ads in the Android settings (Settings → Google → Ads).
+### 4. Cloud save and game services (Google Play Games Services and Apple Game Center / iCloud)
 
-## Usage statistics
+Signing in is completely optional. If you choose to sign in:
 
-To learn how the game is played and improve it, we use [Google Analytics for Firebase](https://firebase.google.com/products/analytics). It collects your interaction with the game (sessions and their length, levels reached and purchases in the in-game shop), an installation ID, on Android your device's advertising ID, and device and app data (model, operating system, language and approximate country). We use this information only for analytics, in aggregated reports: we don't sell it, we don't share it and we don't use it to show you ads. That processing is done by Google under its [privacy policy](https://policies.google.com/privacy).
+- **Android:** **Google Play Games Services** syncs your cloud save progress, achievements, and leaderboards.
+- **iOS:** **Apple Game Center** syncs your achievements and leaderboards, and **iCloud Saved Games** syncs your cloud save progress.
 
-## Crash reports
+These services receive your player ID, public player name, progress, achievements, and scores under [Google's Privacy Policy](https://policies.google.com/privacy) and [Apple's Privacy Policy](https://www.apple.com/legal/privacy/). If you prefer not to sign in, offline local-only storage (`Preferences`) remains available on your device.
 
-If the game closes because of an error, it sends a report to [Firebase Crashlytics](https://firebase.google.com/products/crashlytics): the error and where it happened in the code, the device model, the operating system and game versions, the date and time, and an installation ID. We use it only to find and fix bugs. Crashlytics keeps reports for 90 days.
+## Data stored locally on your device
 
-## Remote settings
+The game stores the following in local app storage (`Preferences`):
 
-The game downloads some game settings from [Firebase Remote Config](https://firebase.google.com/products/remote-config), such as how many rewarded videos you can watch per day, to change them without publishing a new version. For this, Google uses an installation ID.
+- Your game progress: cash, level, shop buildings, upgrades, hired employees, and their levels.
+- Your sound, music, and vibration settings.
+- Local purchase tokens for idempotent delivery.
+- Pending achievements and scores while playing offline.
 
 ## System permissions
 
-On Android, the game uses permissions that need no confirmation from you: Internet and network state, to connect to Google Play Games, send usage statistics and crash reports, download the remote settings and load the ads; the advertising ID and Android's advertising services, used by Google AdMob; and vibration. It does not access your contacts, photos, camera, microphone or precise location. On iPhone it asks for no permissions. The game works the same offline, except for the video ads.
+- **Internet and network state:** used for in-app purchases, optional rewarded ads, Firebase analytics/diagnostics, and optional cloud sync.
+- **Advertising ID / Tracking (ATT on iOS):** used solely for optional Google AdMob rewarded ads, subject to your consent via Google UMP and/or Apple ATT.
+- **Vibration:** used for haptic feedback during gameplay.
 
-## Sharing with third parties
+The game does not access your contacts, photos, camera, microphone, or precise location.
 
-We do not sell data or share it ourselves. The third parties that receive information are Google (Google Play Games, if you sign in; Google Analytics for Firebase, Firebase Crashlytics and Firebase Remote Config, for usage statistics, crash reports and remote settings; and Google AdMob, for the ads) and Apple (Game Center, if you sign in), as described above.
+## Third-party sharing
 
-## Retention and deletion
+Arcaelas Insiders, LLC does not sell personal data. Technical and gameplay data described above is shared only with the providers required to operate those features: Google LLC (Google Play Billing, Google Play Games Services, Google AdMob / UMP, and Firebase) and Apple Inc. (Apple StoreKit, Game Center, and iCloud).
 
-While the game is installed, your progress stays on the device. To delete it, clear the app data from the system settings or uninstall the app. To delete your achievements and scores, use the options of Google Play Games or Game Center. Google Analytics keeps usage statistics for two months and Crashlytics keeps crash reports for 90 days, and then they delete them; if you clear the app data or uninstall it, the new installation gets a different ID. Advertising data is handled by Google under its policy: you can reset or delete your advertising ID in the Android settings. More details on the [data deletion page](../deletion/).
+## Data retention and deletion
+
+Your local progress remains on your device while the app is installed. You can delete both local storage and data synced to Google Play Games Services or Apple Game Center / iCloud by following the step-by-step instructions on our [data deletion page](../deletion/).
 
 ## Children's privacy
 
-The game is suitable for all ages but is not directed to children under 13. We ask no one for personal data; usage statistics, crash reports and ads are handled by Google as described above.
+The game is suitable for general audiences, but is not directed to children under 13. Arcaelas Insiders, LLC does not knowingly collect personal data from children.
 
 ## Changes to this policy
 
-If we update this policy, we'll publish the new version at this same URL and update the effective date.
+If we update this policy, we will publish the new version at this URL and update the effective date.
 
 ## Terms
 
@@ -158,4 +184,6 @@ Use of the game is also governed by the [Terms and Conditions](../terms/).
 
 ## Contact
 
-For any question about this policy: [miguel.guevara@arcaelas.com](mailto:miguel.guevara@arcaelas.com) · [arko.arcaelas.com](https://arko.arcaelas.com/).
+For any privacy inquiries: [com.arcaelas.arepera@arcaelas.com](mailto:com.arcaelas.arepera@arcaelas.com).
+
+© 2026 Arcaelas Insiders, LLC

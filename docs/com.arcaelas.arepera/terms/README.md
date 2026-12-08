@@ -6,35 +6,43 @@ title: Términos y Condiciones — La Arepera
 
 # Términos y Condiciones — La Arepera
 
-Vigentes desde el 23 de noviembre de 2026.
+Vigentes desde el 7 de diciembre de 2026.
 
-Estos términos regulan el uso de La Arepera (paquete `com.arcaelas.arepera`), un juego gratuito de Arcaelas Insiders, LLC. Al descargar, instalar o usar el juego, aceptas estos términos. Si no estás de acuerdo, no lo uses.
+Estos términos regulan el uso de La Arepera (paquete `com.arcaelas.arepera`), un juego móvil gratuito publicado exclusivamente por **Arcaelas Insiders, LLC** (Florida, Estados Unidos). Al descargar, instalar o usar el juego, aceptas estos términos. Si no estás de acuerdo, no lo uses.
 
 ## Licencia de uso
 
-Te damos una licencia personal, no exclusiva, intransferible y revocable para instalar y usar el juego en los dispositivos que controlas, con fines personales y no comerciales, de acuerdo con estos términos y con las reglas de la tienda desde la que lo descargaste.
+Te otorgamos una licencia personal, no exclusiva, intransferible y revocable para instalar y usar el juego en los dispositivos que controlas, con fines personales y no comerciales, de acuerdo con estos términos y con las reglas de la tienda desde la que lo descargaste.
 
 No puedes:
 
 - Vender, alquilar, sublicenciar ni distribuir el juego o partes de él.
 - Copiar, modificar, descompilar o aplicar ingeniería inversa al juego, salvo en la medida en que la ley lo permita expresamente.
-- Usar trucos, programas de terceros o fallas del juego para obtener billetes, niveles, logros o puntajes que no ganaste jugando, ni para alterar las tablas de puntaje.
-- Vender, comprar o intercambiar fuera del juego los billetes o el progreso del juego.
+- Usar trucos, programas de terceros o fallas del juego para obtener billetes, diamantes, niveles, logros o puntajes que no ganaste legítimamente, ni alterar las tablas de clasificación.
+- Vender, comprar o intercambiar fuera del juego los billetes, diamantes o el progreso del juego.
 - Usar el juego para fines ilegales.
 
 ## El juego
 
-La Arepera es un juego de gestión en el que cosechas, preparas y vendes arepas, construyes tu local y contratas empleados. Los billetes, los empleados, sus niveles, las mejoras y cualquier otro elemento del juego son ficticios: no tienen valor en dinero, no se pueden canjear por dinero ni por bienes reales y solo sirven dentro del juego. Los nombres y personajes del juego son ficticios.
+La Arepera es un juego de gestión en el que cosechas, preparas y vendes arepas, construyes tu local y contratas empleados. Los billetes, diamantes, empleados, sus niveles, las mejoras y cualquier otro elemento del juego son ficticios: no tienen valor monetario real, no se pueden canjear por dinero ni por bienes reales y solo tienen validez dentro del juego. Los nombres y personajes del juego son ficticios.
 
-El juego es gratuito: se descarga y se juega completo sin pagar. No tiene compras dentro de la app. Ofrece videos publicitarios opcionales, servidos por Google AdMob: solo se muestran cuando tú lo pides, con un máximo por día, y, si ves uno hasta el final, recibes una cantidad de diamantes del juego definida al azar. Los diamantes son tan ficticios como los demás elementos del juego. Si cierras el video antes de terminar o no hay un anuncio disponible, no hay recompensa.
+La Arepera es gratuita para descargar y jugar. Ofrece videos publicitarios con recompensa opcionales e iniciados únicamente por el usuario, servidos por Google AdMob tanto en Android como en iOS: solo se muestran cuando tú lo solicitas y, al completarlos, recibes una recompensa de diamantes dentro del juego según los límites dinámicos vigentes. Si cierras el video antes de terminar o no hay un anuncio disponible, no se otorga recompensa.
 
-## Servicios de juego
+## Compras integradas
 
-Si inicias sesión en Google Play Juegos o en Game Center, el uso de esos servicios se rige por las condiciones de Google y de Apple. Tus logros y puntajes se muestran en esos servicios con tu nombre de jugador. Podemos corregir o eliminar puntajes obtenidos con trucos o fallas del juego.
+El juego incluye compras integradas opcionales de paquetes consumibles de diamantes (`diamonds_50` de 50 diamantes, `diamonds_100` de 100 diamantes y `diamonds_300` de 300 diamantes):
+
+- Todas las compras de bienes digitales se procesan exclusivamente mediante **Google Play Billing** (Android) y **Apple StoreKit** (iOS). No se acepta Apple Pay ni Google Pay de forma directa para bienes digitales.
+- Arcaelas Insiders, LLC nunca recibe ni almacena datos de tarjetas de pago. El juego almacena localmente tokens de compra únicamente para garantizar la entrega idempotente de los diamantes adquiridos.
+- Los paquetes de diamantes son artículos consumibles virtuales sin valor fuera del juego y no son reembolsables, salvo en los casos y bajo las políticas de reembolso aplicables de Google Play o Apple App Store.
+
+## Servicios de juego y guardado en la nube
+
+El inicio de sesión en **Google Play Games Services** (Android) o **Apple Game Center / iCloud Saved Games** (iOS) es opcional y se rige por las condiciones de Google y de Apple. Si inicias sesión, tu progreso, logros y puntajes se sincronizan con esos servicios. También puedes jugar sin iniciar sesión utilizando únicamente el almacenamiento local del dispositivo (`Preferences`). Podemos corregir o eliminar puntajes obtenidos mediante trucos o fallas del juego.
 
 ## Propiedad intelectual
 
-El juego, su código, su diseño, sus textos, sus gráficos, sus modelos, su música y sus sonidos son propiedad de Arcaelas Insiders, LLC o se usan con licencia. Las tipografías se usan bajo la licencia SIL Open Font License. Estos términos no te transfieren ningún derecho sobre el juego, salvo la licencia de uso descrita arriba.
+El juego, su código, diseño, textos, gráficos, modelos, música y sonidos son propiedad de Arcaelas Insiders, LLC o se utilizan bajo licencia. Las tipografías se usan bajo la licencia SIL Open Font License. Estos términos no te transfieren ningún derecho sobre el juego, salvo la licencia de uso descrita arriba.
 
 ## Privacidad
 
@@ -42,11 +50,11 @@ El tratamiento de datos se describe en la [Política de Privacidad](../privacy/)
 
 ## Tiendas de aplicaciones
 
-Si descargaste el juego desde Google Play, también se aplican las condiciones de Google Play. Si lo descargaste desde el App Store, también se aplica el [Contrato de Licencia de Usuario Final estándar de Apple](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/). En ese caso, estos términos son entre tú y Arcaelas Insiders, LLC, no con Apple; Apple no es responsable del juego ni de su contenido, no tiene obligación de darle mantenimiento ni soporte, y es tercero beneficiario de estos términos con derecho a hacerlos valer frente a ti.
+Si descargaste el juego desde Google Play, también se aplican las condiciones de Google Play. Si lo descargaste desde el App Store, también se aplica el [Contrato de Licencia de Usuario Final estándar de Apple](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/). En ese caso, estos términos se celebran entre tú y Arcaelas Insiders, LLC, y no con Apple; Apple no es responsable del juego ni de su contenido, no tiene obligación de darle mantenimiento ni soporte, y es tercero beneficiario de estos términos con derecho a hacerlos valer frente a ti.
 
 ## Actualizaciones y cambios en el juego
 
-Podemos actualizar el juego para corregir errores, mejorarlo, equilibrar su economía o cumplir con requisitos de las tiendas o de la ley. Los precios dentro del juego, las cantidades y el funcionamiento de sus elementos pueden cambiar, y algunas funciones pueden dejar de estar disponibles. Una actualización puede reiniciar el progreso cuando el juego cambia de forma importante; en ese caso el juego te lo avisa.
+Podemos actualizar el juego para corregir errores, mejorarlo, equilibrar su economía (incluidos los límites dinámicos de recompensas) o cumplir con requisitos de las tiendas o de la ley. Los precios dentro del juego, las cantidades y el funcionamiento de sus elementos pueden cambiar, y algunas funciones pueden dejar de estar disponibles.
 
 ## Sin garantías
 
@@ -54,7 +62,7 @@ El juego se ofrece «tal cual» y «según disponibilidad», sin garantías de n
 
 ## Limitación de responsabilidad
 
-En la medida máxima que permita la ley aplicable, Arcaelas Insiders, LLC no será responsable de daños indirectos, incidentales, especiales o consecuentes, ni de la pérdida de datos, de progreso o de elementos del juego, derivados del uso o de la imposibilidad de usar el juego. Como el juego es gratuito, nuestra responsabilidad total, si la hubiera, no superará el monto que hayas pagado por él. Nada en estos términos limita los derechos que la ley de tu país te reconoce como consumidor y que no se pueden renunciar.
+En la medida máxima que permita la ley aplicable, Arcaelas Insiders, LLC no será responsable de daños indirectos, incidentales, especiales o consecuentes, ni de la pérdida de datos, progreso o elementos virtuales del juego, derivados del uso o de la imposibilidad de usar el juego. En ningún caso nuestra responsabilidad total acumulada superará el monto que hayas pagado por compras integradas dentro del juego durante los doce (12) meses anteriores al reclamo. Nada en estos términos limita los derechos que la ley de tu país te reconoce como consumidor y que no pueden renunciarse.
 
 ## Terminación
 
@@ -62,49 +70,61 @@ Puedes dejar de usar el juego en cualquier momento desinstalándolo. La licencia
 
 ## Cambios a estos términos
 
-Si actualizamos estos términos, publicaremos la nueva versión en esta misma dirección y actualizaremos la fecha de vigencia. Si sigues usando el juego después del cambio, aceptas los términos actualizados.
+Si actualizamos estos términos, publicaremos la nueva versión en esta misma dirección y actualizaremos la fecha de vigencia. Si continúas usando el juego después del cambio, aceptas los términos actualizados.
+
+## Ley aplicable
+
+Estos términos se rigen por las leyes del Estado de Florida, Estados Unidos, sin perjuicio de sus normas sobre conflicto de leyes ni de los derechos irrenunciables que la legislación de protección al consumidor de tu jurisdicción te reconozca.
 
 ## Contacto
 
-Para cualquier pregunta sobre estos términos: [miguel.guevara@arcaelas.com](mailto:miguel.guevara@arcaelas.com) · [arko.arcaelas.com](https://arko.arcaelas.com/).
+Para cualquier consulta sobre estos términos: [com.arcaelas.arepera@arcaelas.com](mailto:com.arcaelas.arepera@arcaelas.com).
 
 ---
 
 # Terms and Conditions — La Arepera
 
-Effective November 23, 2026.
+Effective December 7, 2026.
 
-These terms govern the use of La Arepera (package `com.arcaelas.arepera`), a free game by Arcaelas Insiders, LLC. By downloading, installing or using the game, you accept these terms. If you do not agree, do not use it.
+These terms govern the use of La Arepera (package `com.arcaelas.arepera`), a free-to-play mobile game published exclusively by **Arcaelas Insiders, LLC** (Florida, United States). By downloading, installing, or using the game, you accept these terms. If you do not agree, do not use it.
 
 ## License
 
-We grant you a personal, non-exclusive, non-transferable and revocable license to install and use the game on devices you control, for personal and non-commercial purposes, in accordance with these terms and the rules of the store you downloaded it from.
+We grant you a personal, non-exclusive, non-transferable, and revocable license to install and use the game on devices you control, for personal and non-commercial purposes, in accordance with these terms and the rules of the store from which you downloaded it.
 
 You may not:
 
-- Sell, rent, sublicense or distribute the game or any part of it.
-- Copy, modify, decompile or reverse engineer the game, except to the extent the law expressly allows it.
-- Use cheats, third-party software or game bugs to obtain cash, levels, achievements or scores you did not earn by playing, or to tamper with the leaderboards.
-- Sell, buy or trade the game's cash or progress outside the game.
+- Sell, rent, sublicense, or distribute the game or any part of it.
+- Copy, modify, decompile, or reverse engineer the game, except to the extent expressly permitted by law.
+- Use cheats, third-party software, or game bugs to obtain cash, diamonds, levels, achievements, or scores you did not earn legitimately, or tamper with leaderboards.
+- Sell, buy, or trade the game's cash, diamonds, or progress outside the game.
 - Use the game for illegal purposes.
 
 ## The game
 
-La Arepera is a management game in which you harvest, prepare and sell arepas, build your shop and hire employees. Cash, employees, their levels, upgrades and any other game item are fictional: they have no monetary value, cannot be exchanged for money or real goods and are only usable inside the game. The game's names and characters are fictional.
+La Arepera is a management game in which you harvest, prepare, and sell arepas, build your shop, and hire employees. Cash, diamonds, employees, their levels, upgrades, and any other game items are fictional: they have no real-world monetary value, cannot be exchanged for money or real goods, and are valid only inside the game. The game's names and characters are fictional.
 
-The game is free: it is downloaded and fully played without paying. It has no in-app purchases. It offers optional video ads, served by Google AdMob: they are shown only when you ask for one, up to a daily maximum, and, if you watch it to the end, you receive a randomly drawn amount of in-game diamonds. Diamonds are as fictional as every other game item. If you close the video before it ends or no ad is available, there is no reward.
+La Arepera is free to download and play. It offers optional, user-initiated rewarded video ads served by Google AdMob on both Android and iOS: ads are shown only when you request one and, upon completion, you receive an in-game diamond reward subject to active dynamic limits. If you close the video before it ends or no ad is available, no reward is granted.
 
-## Game services
+## In-app purchases
 
-If you sign in to Google Play Games or Game Center, the use of those services is governed by Google's and Apple's terms. Your achievements and scores are shown in those services with your player name. We may correct or remove scores obtained with cheats or game bugs.
+The game includes optional consumable diamond pack in-app purchases (`diamonds_50` for 50 diamonds, `diamonds_100` for 100 diamonds, and `diamonds_300` for 300 diamonds):
+
+- All digital goods purchases are processed exclusively through **Google Play Billing** (Android) and **Apple StoreKit** (iOS). Apple Pay and Google Pay are not accepted directly for digital goods.
+- Arcaelas Insiders, LLC never receives or stores payment card data. The game stores local purchase tokens solely to ensure idempotent delivery of purchased diamonds.
+- Diamond packs are virtual consumable items with no value outside the game and are non-refundable, except as provided under applicable Google Play or Apple App Store refund policies.
+
+## Game services and cloud save
+
+Signing in to **Google Play Games Services** (Android) or **Apple Game Center / iCloud Saved Games** (iOS) is optional and governed by Google's and Apple's terms. If you sign in, your progress, achievements, and scores sync with those services. You may also play without signing in using local-only storage (`Preferences`) on your device. We may correct or remove scores obtained through cheats or game bugs.
 
 ## Intellectual property
 
-The game, its code, design, texts, graphics, models, music and sounds are owned by Arcaelas Insiders, LLC or used under license. Fonts are used under the SIL Open Font License. These terms do not transfer to you any right over the game other than the license described above.
+The game, its code, design, texts, graphics, models, music, and sounds are owned by Arcaelas Insiders, LLC or used under license. Fonts are used under the SIL Open Font License. These terms do not transfer to you any rights to the game other than the license described above.
 
 ## Privacy
 
-Data handling is described in the [Privacy Policy](../privacy/), which is part of these terms.
+Data handling is described in the [Privacy Policy](../privacy/), which is incorporated into these terms.
 
 ## App stores
 
@@ -112,24 +132,30 @@ If you downloaded the game from Google Play, Google Play's terms also apply. If 
 
 ## Updates and changes to the game
 
-We may update the game to fix bugs, improve it, rebalance its economy or meet store or legal requirements. In-game prices, quantities and the behavior of game items may change, and some features may stop being available. An update may reset progress when the game changes significantly; in that case the game tells you.
+We may update the game to fix bugs, improve performance, rebalance its economy (including dynamic reward limits), or meet store or legal requirements. In-game prices, quantities, and item behavior may change, and some features may be discontinued.
 
 ## No warranties
 
-The game is provided "as is" and "as available", without warranties of any kind, express or implied, including merchantability, fitness for a particular purpose and non-infringement, to the extent the law allows. We do not guarantee that the game is error-free or will work without interruptions.
+The game is provided "as is" and "as available", without warranties of any kind, express or implied, including merchantability, fitness for a particular purpose, and non-infringement, to the extent permitted by law. We do not guarantee that the game will be error-free or uninterrupted.
 
 ## Limitation of liability
 
-To the maximum extent permitted by applicable law, Arcaelas Insiders, LLC will not be liable for indirect, incidental, special or consequential damages, or for loss of data, progress or game items, arising from the use of or inability to use the game. Since the game is free, our total liability, if any, will not exceed the amount you paid for it. Nothing in these terms limits the rights that the law of your country grants you as a consumer and that cannot be waived.
+To the maximum extent permitted by applicable law, Arcaelas Insiders, LLC shall not be liable for indirect, incidental, special, or consequential damages, or for loss of data, progress, or virtual items, arising from the use of or inability to use the game. In no event shall our total cumulative liability exceed the amount you paid for in-app purchases in the game during the twelve (12) months preceding the claim. Nothing in these terms limits any non-waivable consumer rights granted to you by the laws of your jurisdiction.
 
 ## Termination
 
-You may stop using the game at any time by uninstalling it. The license ends automatically if you breach these terms; in that case you must stop using the game and uninstall it.
+You may stop using the game at any time by uninstalling it. The license terminates automatically if you breach these terms; in that case you must stop using the game and uninstall it.
 
 ## Changes to these terms
 
-If we update these terms, we'll publish the new version at this same URL and update the effective date. If you keep using the game after the change, you accept the updated terms.
+If we update these terms, we will publish the new version at this same URL and update the effective date. Continuing to use the game after a change constitutes acceptance of the updated terms.
+
+## Governing law
+
+These terms are governed by the laws of the State of Florida, United States, without regard to conflict-of-law principles and without prejudice to any non-waivable consumer protection rights under the laws of your jurisdiction.
 
 ## Contact
 
-For any question about these terms: [miguel.guevara@arcaelas.com](mailto:miguel.guevara@arcaelas.com) · [arko.arcaelas.com](https://arko.arcaelas.com/).
+For any questions about these terms: [com.arcaelas.arepera@arcaelas.com](mailto:com.arcaelas.arepera@arcaelas.com).
+
+© 2026 Arcaelas Insiders, LLC
