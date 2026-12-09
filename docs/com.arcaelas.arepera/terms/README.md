@@ -6,9 +6,9 @@ title: Términos y Condiciones — La Arepera
 
 # Términos y Condiciones — La Arepera
 
-Vigentes desde el 7 de diciembre de 2026.
+Vigentes desde el 9 de diciembre de 2026.
 
-Estos términos regulan el uso de La Arepera (paquete `com.arcaelas.arepera`), un juego móvil gratuito publicado exclusivamente por **Arcaelas Insiders, LLC** (Florida, Estados Unidos). Al descargar, instalar o usar el juego, aceptas estos términos. Si no estás de acuerdo, no lo uses.
+Estos términos regulan el uso de La Arepera (paquete `com.arcaelas.arepera`), un juego móvil (gratuito en Android y de pago de $0.99 USD en iOS) publicado exclusivamente por **Arcaelas Insiders, LLC** (Florida, Estados Unidos). Al descargar, instalar o usar el juego, aceptas estos términos. Si no estás de acuerdo, no lo uses.
 
 ## Licencia de uso
 
@@ -26,7 +26,7 @@ No puedes:
 
 La Arepera es un juego de gestión en el que cosechas, preparas y vendes arepas, construyes tu local y contratas empleados. Los billetes, diamantes, empleados, sus niveles, las mejoras y cualquier otro elemento del juego son ficticios: no tienen valor monetario real, no se pueden canjear por dinero ni por bienes reales y solo tienen validez dentro del juego. Los nombres y personajes del juego son ficticios.
 
-La Arepera es gratuita para descargar y jugar. Ofrece videos publicitarios con recompensa opcionales e iniciados únicamente por el usuario, servidos por Google AdMob tanto en Android como en iOS: solo se muestran cuando tú lo solicitas y, al completarlos, recibes una recompensa de diamantes dentro del juego según los límites dinámicos vigentes. Si cierras el video antes de terminar o no hay un anuncio disponible, no se otorga recompensa.
+La Arepera es gratuita para descargar y jugar en Android, y tiene un costo de descarga de $0.99 USD en iOS (App Store). Ofrece videos publicitarios con recompensa opcionales e iniciados únicamente por el usuario, servidos por Google AdMob tanto en Android como en iOS: solo se muestran cuando tú lo solicitas y, al completarlos, recibes una recompensa de diamantes dentro del juego según los límites dinámicos vigentes. Si cierras el video antes de terminar o no hay un anuncio disponible, no se otorga recompensa.
 
 ## Compras integradas
 
@@ -62,7 +62,7 @@ El juego se ofrece «tal cual» y «según disponibilidad», sin garantías de n
 
 ## Limitación de responsabilidad
 
-En la medida máxima que permita la ley aplicable, Arcaelas Insiders, LLC no será responsable de daños indirectos, incidentales, especiales o consecuentes, ni de la pérdida de datos, progreso o elementos virtuales del juego, derivados del uso o de la imposibilidad de usar el juego. En ningún caso nuestra responsabilidad total acumulada superará el monto que hayas pagado por compras integradas dentro del juego durante los doce (12) meses anteriores al reclamo. Nada en estos términos limita los derechos que la ley de tu país te reconoce como consumidor y que no pueden renunciarse.
+En la medida máxima que permita la ley aplicable, Arcaelas Insiders, LLC no será responsable de daños indirectos, incidentales, especiales o consecuentes, ni de la pérdida de datos, progreso o elementos virtuales del juego, derivados del uso o de la imposibilidad de usar el juego. En ningún caso nuestra responsabilidad total acumulada superará el monto que hayas pagado por la descarga del juego o por compras integradas dentro del juego durante los doce (12) meses anteriores al reclamo. Nada en estos términos limita los derechos que la ley de tu país te reconoce como consumidor y que no pueden renunciarse.
 
 ## Terminación
 
@@ -84,9 +84,9 @@ Para cualquier consulta sobre estos términos: [com.arcaelas.arepera@arcaelas.co
 
 # Terms and Conditions — La Arepera
 
-Effective December 7, 2026.
+Effective December 9, 2026.
 
-These terms govern the use of La Arepera (package `com.arcaelas.arepera`), a free-to-play mobile game published exclusively by **Arcaelas Insiders, LLC** (Florida, United States). By downloading, installing, or using the game, you accept these terms. If you do not agree, do not use it.
+These terms govern the use of La Arepera (package `com.arcaelas.arepera`), a mobile game (free on Android and $0.99 USD on iOS) published exclusively by **Arcaelas Insiders, LLC** (Florida, United States). By downloading, installing, or using the game, you accept these terms. If you do not agree, do not use it.
 
 ## License
 
@@ -104,7 +104,7 @@ You may not:
 
 La Arepera is a management game in which you harvest, prepare, and sell arepas, build your shop, and hire employees. Cash, diamonds, employees, their levels, upgrades, and any other game items are fictional: they have no real-world monetary value, cannot be exchanged for money or real goods, and are valid only inside the game. The game's names and characters are fictional.
 
-La Arepera is free to download and play. It offers optional, user-initiated rewarded video ads served by Google AdMob on both Android and iOS: ads are shown only when you request one and, upon completion, you receive an in-game diamond reward subject to active dynamic limits. If you close the video before it ends or no ad is available, no reward is granted.
+La Arepera is free to download and play on Android and costs $0.99 USD to download on iOS (App Store). It offers optional, user-initiated rewarded video ads served by Google AdMob on both Android and iOS: ads are shown only when you request one and, upon completion, you receive an in-game diamond reward subject to active dynamic limits. If you close the video before it ends or no ad is available, no reward is granted.
 
 ## In-app purchases
 
@@ -140,7 +140,7 @@ The game is provided "as is" and "as available", without warranties of any kind,
 
 ## Limitation of liability
 
-To the maximum extent permitted by applicable law, Arcaelas Insiders, LLC shall not be liable for indirect, incidental, special, or consequential damages, or for loss of data, progress, or virtual items, arising from the use of or inability to use the game. In no event shall our total cumulative liability exceed the amount you paid for in-app purchases in the game during the twelve (12) months preceding the claim. Nothing in these terms limits any non-waivable consumer rights granted to you by the laws of your jurisdiction.
+To the maximum extent permitted by applicable law, Arcaelas Insiders, LLC shall not be liable for indirect, incidental, special, or consequential damages, or for loss of data, progress, or virtual items, arising from the use of or inability to use the game. In no event shall our total cumulative liability exceed the amount you paid to download the game or for in-app purchases in the game during the twelve (12) months preceding the claim. Nothing in these terms limits any non-waivable consumer rights granted to you by the laws of your jurisdiction.
 
 ## Termination
 
