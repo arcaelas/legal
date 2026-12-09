@@ -6,13 +6,13 @@ title: Política de Privacidad — La Arepera
 
 # Política de Privacidad — La Arepera
 
-Vigente desde el 7 de diciembre de 2026.
+Vigente desde el 9 de diciembre de 2026.
 
-> **TL;DR:** La Arepera es un juego gratuito con compras integradas opcionales de paquetes de diamantes y videos publicitarios con recompensa opcionales servidos por Google AdMob en Android y iOS. Usamos Firebase (Analytics, Crashlytics y Remote Config) para estabilidad, diagnóstico de fallos y configuración dinámica de recompensas. Si decides iniciar sesión en Google Play Juegos o Apple Game Center / iCloud, tu progreso, logros y puntajes se sincronizan en esos servicios; también puedes jugar sin iniciar sesión usando solo el almacenamiento local de tu dispositivo.
+> **TL;DR:** La Arepera es un juego móvil (gratuito en Android y de pago único de $0.99 USD en iOS) con compras integradas opcionales de paquetes de diamantes y videos publicitarios con recompensa opcionales servidos por Google AdMob en Android y iOS. Usamos Firebase (Analytics, Crashlytics y Remote Config) para estabilidad, diagnóstico de fallos y configuración dinámica de recompensas. Si decides iniciar sesión en Google Play Juegos o Apple Game Center / iCloud, tu progreso, logros y puntajes se sincronizan en esos servicios; también puedes jugar sin iniciar sesión usando solo el almacenamiento local de tu dispositivo.
 
 ## Quiénes somos
 
-La Arepera (paquete `com.arcaelas.arepera`) es un juego móvil gratuito publicado exclusivamente por **Arcaelas Insiders, LLC** (Florida, Estados Unidos). Esta política describe cómo se recopilan, usan y protegen los datos cuando juegas en Android o iOS.
+La Arepera (paquete `com.arcaelas.arepera`) es un juego móvil (gratuito en Android y de pago de $0.99 USD en iOS) publicado exclusivamente por **Arcaelas Insiders, LLC** (Florida, Estados Unidos). Esta política describe cómo se recopilan, usan y protegen los datos cuando juegas en Android o iOS.
 
 ## Qué datos recopilamos y qué servicios usamos
 
@@ -98,13 +98,13 @@ Para cualquier consulta sobre privacidad: [com.arcaelas.arepera@arcaelas.com](ma
 
 # Privacy Policy — La Arepera
 
-Effective December 7, 2026.
+Effective December 9, 2026.
 
-> **TL;DR:** La Arepera is a free-to-play mobile game with optional diamond pack in-app purchases and optional user-initiated rewarded video ads served by Google AdMob on Android and iOS. We use Firebase (Analytics, Crashlytics, and Remote Config) for stability, crash diagnostics, and dynamic reward limits. If you choose to sign in to Google Play Games Services or Apple Game Center / iCloud, your progress, achievements, and scores sync with those services; you can also play without signing in using local-only storage on your device.
+> **TL;DR:** La Arepera is a mobile game (free to download on Android and $0.99 USD on iOS) with optional diamond pack in-app purchases and optional user-initiated rewarded video ads served by Google AdMob on Android and iOS. We use Firebase (Analytics, Crashlytics, and Remote Config) for stability, crash diagnostics, and dynamic reward limits. If you choose to sign in to Google Play Games Services or Apple Game Center / iCloud, your progress, achievements, and scores sync with those services; you can also play without signing in using local-only storage on your device.
 
 ## Who we are
 
-La Arepera (package `com.arcaelas.arepera`) is a free-to-play mobile game published exclusively by **Arcaelas Insiders, LLC** (Florida, United States). This policy explains how data is collected, used, and protected when you play on Android or iOS.
+La Arepera (package `com.arcaelas.arepera`) is a mobile game (free on Android and $0.99 USD on iOS) published exclusively by **Arcaelas Insiders, LLC** (Florida, United States). This policy explains how data is collected, used, and protected when you play on Android or iOS.
 
 ## What data we collect and services we use
 

@@ -32,7 +32,7 @@ Sí, automáticamente en tu dispositivo mediante almacenamiento local (`Preferen
 
 ### ¿El juego tiene compras o anuncios?
 
-La Arepera es gratuita para descargar y jugar. Incluye compras integradas opcionales de paquetes de diamantes (`diamonds_50`, `diamonds_100` y `diamonds_300`) procesadas por Google Play Billing o Apple StoreKit, y videos publicitarios con recompensa opcionales servidos por Google AdMob tanto en Android como en iOS (solo aparecen cuando tú decides verlos; nunca se muestran solos).
+La Arepera es gratuita para descargar y jugar en Android y tiene un costo de $0.99 USD en iOS (App Store). Incluye compras integradas opcionales de paquetes de diamantes (`diamonds_50`, `diamonds_100` y `diamonds_300`) procesadas por Google Play Billing o Apple StoreKit, y videos publicitarios con recompensa opcionales servidos por Google AdMob tanto en Android como en iOS (solo aparecen cuando tú decides verlos; nunca se muestran solos).
 
 ### No veo mis logros o mi progreso en la nube
 
@@ -68,7 +68,7 @@ Yes, automatically on your device using local storage (`Preferences`). If you al
 
 ### Does the game have purchases or ads?
 
-La Arepera is free to download and play. It offers optional consumable diamond pack in-app purchases (`diamonds_50`, `diamonds_100`, and `diamonds_300`) processed through Google Play Billing or Apple StoreKit, and optional user-initiated rewarded video ads served by Google AdMob on both Android and iOS (shown only when you choose to watch one; never shown unprompted).
+La Arepera is free to download and play on Android and costs $0.99 USD on iOS (App Store). It offers optional consumable diamond pack in-app purchases (`diamonds_50`, `diamonds_100`, and `diamonds_300`) processed through Google Play Billing or Apple StoreKit, and optional user-initiated rewarded video ads served by Google AdMob on both Android and iOS (shown only when you choose to watch one; never shown unprompted).
 
 ### I cannot see my achievements or cloud progress
 
