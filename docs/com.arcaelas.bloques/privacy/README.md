@@ -86,7 +86,7 @@ Si actualizamos esta política, publicaremos la nueva versión en esta misma dir
 
 ## Contacto
 
-ARCAELAS INSIDERS, LLC. Para cualquier pregunta sobre esta política: [miguel.guevara@arcaelas.com](mailto:miguel.guevara@arcaelas.com).
+ARCAELAS INSIDERS, LLC. Para cualquier pregunta sobre esta política: [com.arcaelas.bloques@arcaelas.com](mailto:com.arcaelas.bloques@arcaelas.com).
 
 ---
 
@@ -172,6 +172,6 @@ If we update this policy, we'll publish the new version at this same URL and upd
 
 ## Contact
 
-ARCAELAS INSIDERS, LLC. For any question about this policy: [miguel.guevara@arcaelas.com](mailto:miguel.guevara@arcaelas.com).
+ARCAELAS INSIDERS, LLC. For any question about this policy: [com.arcaelas.bloques@arcaelas.com](mailto:com.arcaelas.bloques@arcaelas.com).
 
 © 2026 Arcaelas Insiders, LLC
