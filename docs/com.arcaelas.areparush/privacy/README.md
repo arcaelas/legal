@@ -1,18 +1,18 @@
 ---
-title: Política de Privacidad — Arepa Rush
+title: Política de Privacidad — Las Arepas: Rush
 ---
 
 [← Arcaelas Legal](../../)
 
-# Política de Privacidad — Arepa Rush
+# Política de Privacidad — Las Arepas: Rush
 
 Vigente desde el 21 de diciembre de 2026.
 
-> **TL;DR:** Arepa Rush es un juego móvil gratuito con compras integradas opcionales no consumibles (`infinite_lives`, `premium` y `premium_upgrade`) y anuncios (intersticiales entre niveles y videos con recompensa opcionales para pistas) servidos por Google AdMob. Usamos Firebase (Analytics, Crashlytics y Remote Config) para estabilidad, diagnóstico de fallos y configuración remota. Tu progreso se guarda únicamente de forma local en tu dispositivo.
+> **TL;DR:** Las Arepas: Rush es un juego móvil gratuito con compras integradas opcionales no consumibles (`infinite_lives`, `premium` y `premium_upgrade`) y anuncios (intersticiales entre niveles y videos con recompensa opcionales para pistas) servidos por Google AdMob. Usamos Firebase (Analytics, Crashlytics y Remote Config) para estabilidad, diagnóstico de fallos y configuración remota. Si decides iniciar sesión en Google Play Juegos, tu progreso se respalda en la nube; también puedes jugar sin iniciar sesión usando solo el almacenamiento local de tu dispositivo.
 
 ## Quiénes somos
 
-Arepa Rush (paquete `com.arcaelas.areparush`) es un videojuego móvil publicado exclusivamente por **Arcaelas Insiders, LLC** (Florida, Estados Unidos). Esta política describe cómo se recopilan, usan y protegen los datos cuando juegas en Android o iOS.
+Las Arepas: Rush (paquete `com.arcaelas.areparush`) es un videojuego móvil publicado exclusivamente por **Arcaelas Insiders, LLC** (Florida, Estados Unidos). Esta política describe cómo se recopilan, usan y protegen los datos cuando juegas en Android o iOS.
 
 ## Qué datos recopilamos y qué servicios usamos
 
@@ -43,6 +43,10 @@ Utilizamos servicios de **Firebase** (Google LLC) para mantener y mejorar la est
 - **Firebase Analytics:** registra eventos agregados de uso y jugabilidad para comprender el rendimiento general de la aplicación.
 - **Firebase Crashlytics:** recopila informes técnicos de errores y cierres inesperados (trazas de pila, modelo de dispositivo, versión del sistema operativo y estado de la app en el momento del fallo).
 - **Firebase Remote Config:** descarga parámetros técnicos de configuración remota sin recopilar datos personales identificables.
+
+### 4. Guardado en la nube (Google Play Juegos)
+
+El inicio de sesión en **Google Play Games Services** es completamente opcional. Si decides iniciar sesión en Android, tu progreso de niveles y recetas descubiertas se sincroniza en la nube mediante Google Play Juegos bajo la [Política de Privacidad de Google](https://policies.google.com/privacy?hl=es).
 
 ## Datos almacenados localmente en tu dispositivo
 
@@ -87,11 +91,11 @@ Para cualquier consulta sobre privacidad: [com.arcaelas.areparush@arcaelas.com](
 
 ---
 
-# Privacy Policy — Arepa Rush
+# Privacy Policy — Las Arepas: Rush
 
 Effective December 21, 2026.
 
-> **TL;DR:** Arepa Rush is a free mobile game with optional non-consumable in-app purchases (`infinite_lives`, `premium`, and `premium_upgrade`) and ads (interstitials after completing levels and optional user-initiated rewarded videos for hints) served by Google AdMob. We use Firebase (Analytics, Crashlytics, and Remote Config) for stability, crash diagnostics, and remote configuration. Your progress is stored locally on your device only.
+> **TL;DR:** Las Arepas: Rush is a free mobile game with optional non-consumable in-app purchases (`infinite_lives`, `premium`, and `premium_upgrade`) and ads (interstitials after completing levels and optional user-initiated rewarded videos for hints) served by Google AdMob. We use Firebase (Analytics, Crashlytics, and Remote Config) for stability, crash diagnostics, and remote configuration. If you choose to sign in to Google Play Games Services, your progress syncs to the cloud; you can also play offline using local device storage.
 
 ## Who we are
 
@@ -126,6 +130,10 @@ We use **Firebase** (Google LLC) to maintain and improve stability:
 - **Firebase Analytics:** logs aggregated usage and gameplay events to understand overall app performance.
 - **Firebase Crashlytics:** collects technical crash reports (stack traces, device model, OS version, and app state at crash time).
 - **Firebase Remote Config:** fetches technical configuration parameters without collecting personally identifiable data.
+
+### 4. Cloud saves (Google Play Games Services)
+
+Signing in to **Google Play Games Services** is completely optional. If you sign in on Android, your level progress and discovered recipes sync to the cloud under the [Google Privacy Policy](https://policies.google.com/privacy).
 
 ## Data stored locally on your device
 
