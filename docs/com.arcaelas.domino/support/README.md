@@ -6,7 +6,7 @@ title: Soporte — Dominó: El Venezolano
 
 # Soporte — Dominó: El Venezolano
 
-¿Necesitas ayuda con Dominó: El Venezolano? Escríbenos a [miguel.guevara@arcaelas.com](mailto:miguel.guevara@arcaelas.com) · [arko.arcaelas.com](https://arko.arcaelas.com/). Cuéntanos qué ocurrió, el modelo de tu teléfono y la versión de su sistema, y te respondemos por correo.
+¿Necesitas ayuda con Dominó: El Venezolano? Escríbenos a [com.arcaelas.domino@arcaelas.com](mailto:com.arcaelas.domino@arcaelas.com) · [arko.arcaelas.com](https://arko.arcaelas.com/). Cuéntanos qué ocurrió, el modelo de tu teléfono y la versión de su sistema, y te respondemos por correo.
 
 ## Preguntas frecuentes
 
@@ -49,7 +49,7 @@ No. Contra la computadora se juega sin conexión, y en red solo hace falta una w
 
 # Support — Dominó: El Venezolano
 
-Need help with Dominó: El Venezolano? Write to us at [miguel.guevara@arcaelas.com](mailto:miguel.guevara@arcaelas.com) · [arko.arcaelas.com](https://arko.arcaelas.com/). Tell us what happened, your phone model and its system version, and we'll reply by email.
+Need help with Dominó: El Venezolano? Write to us at [com.arcaelas.domino@arcaelas.com](mailto:com.arcaelas.domino@arcaelas.com) · [arko.arcaelas.com](https://arko.arcaelas.com/). Tell us what happened, your phone model and its system version, and we'll reply by email.
 
 ## Frequently asked questions
 

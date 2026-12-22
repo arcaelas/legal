@@ -6,7 +6,7 @@ title: Soporte — Palabreos
 
 # Soporte — Palabreos
 
-¿Necesitas ayuda con Palabreos? Escríbenos a [miguel.guevara@arcaelas.com](mailto:miguel.guevara@arcaelas.com) · [arko.arcaelas.com](https://arko.arcaelas.com/). Cuéntanos qué ocurrió, el modelo de tu teléfono y la versión de su sistema, y te respondemos por correo.
+¿Necesitas ayuda con Palabreos? Escríbenos a [com.arcaelas.worders@arcaelas.com](mailto:com.arcaelas.worders@arcaelas.com) · [arko.arcaelas.com](https://arko.arcaelas.com/). Cuéntanos qué ocurrió, el modelo de tu teléfono y la versión de su sistema, y te respondemos por correo.
 
 ## Preguntas frecuentes
 
@@ -57,13 +57,13 @@ Borra los datos de la app desde los ajustes del sistema o desinstálala. Más de
 
 ## Contacto
 
-Para cualquier otra consulta: [miguel.guevara@arcaelas.com](mailto:miguel.guevara@arcaelas.com) · [arko.arcaelas.com](https://arko.arcaelas.com/).
+Para cualquier otra consulta: [com.arcaelas.worders@arcaelas.com](mailto:com.arcaelas.worders@arcaelas.com) · [arko.arcaelas.com](https://arko.arcaelas.com/).
 
 ---
 
 # Support — Palabreos
 
-Need help with Palabreos? Write to [miguel.guevara@arcaelas.com](mailto:miguel.guevara@arcaelas.com) · [arko.arcaelas.com](https://arko.arcaelas.com/). Tell us what happened, your phone model and its system version, and we will answer by email.
+Need help with Palabreos? Write to [com.arcaelas.worders@arcaelas.com](mailto:com.arcaelas.worders@arcaelas.com) · [arko.arcaelas.com](https://arko.arcaelas.com/). Tell us what happened, your phone model and its system version, and we will answer by email.
 
 ## Frequently asked questions
 
@@ -114,6 +114,6 @@ Clear the app data from the system settings or uninstall the app. More details i
 
 ## Contact
 
-For any other question: [miguel.guevara@arcaelas.com](mailto:miguel.guevara@arcaelas.com) · [arko.arcaelas.com](https://arko.arcaelas.com/).
+For any other question: [com.arcaelas.worders@arcaelas.com](mailto:com.arcaelas.worders@arcaelas.com) · [arko.arcaelas.com](https://arko.arcaelas.com/).
 
 © 2026 Arcaelas Insiders, LLC

@@ -6,7 +6,7 @@ title: "Soporte — Minicraft: Alessandro"
 
 # Soporte — Minicraft: Alessandro
 
-¿Necesitas ayuda con Minicraft: Alessandro? Escríbenos a [miguel.guevara@arcaelas.com](mailto:miguel.guevara@arcaelas.com). Cuéntanos qué ocurrió, el modelo de tu teléfono y la versión de Android, y te respondemos por correo.
+¿Necesitas ayuda con Minicraft: Alessandro? Escríbenos a [com.arcaelas.bloques@arcaelas.com](mailto:com.arcaelas.bloques@arcaelas.com). Cuéntanos qué ocurrió, el modelo de tu teléfono y la versión de Android, y te respondemos por correo.
 
 ## Preguntas frecuentes
 
@@ -46,7 +46,7 @@ Borra los datos de la aplicación desde los ajustes de Android o desinstálala. 
 
 # Support — Minicraft: Alessandro
 
-Need help with Minicraft: Alessandro? Write to us at [miguel.guevara@arcaelas.com](mailto:miguel.guevara@arcaelas.com). Tell us what happened, your phone model and its Android version, and we'll reply by email.
+Need help with Minicraft: Alessandro? Write to us at [com.arcaelas.bloques@arcaelas.com](mailto:com.arcaelas.bloques@arcaelas.com). Tell us what happened, your phone model and its Android version, and we'll reply by email.
 
 ## Frequently asked questions
 

@@ -21,7 +21,7 @@ Las consultas de significados las recibe la Fundación Wikimedia según su [pol�
 
 ## ¿Necesitas ayuda?
 
-Escríbenos a [miguel.guevara@arcaelas.com](mailto:miguel.guevara@arcaelas.com) · [arko.arcaelas.com](https://arko.arcaelas.com/).
+Escríbenos a [com.arcaelas.worders@arcaelas.com](mailto:com.arcaelas.worders@arcaelas.com) · [arko.arcaelas.com](https://arko.arcaelas.com/).
 
 ---
 
@@ -42,6 +42,6 @@ Meaning lookups are received by the Wikimedia Foundation under its [privacy poli
 
 ## Need help?
 
-Email us at [miguel.guevara@arcaelas.com](mailto:miguel.guevara@arcaelas.com) · [arko.arcaelas.com](https://arko.arcaelas.com/).
+Email us at [com.arcaelas.worders@arcaelas.com](mailto:com.arcaelas.worders@arcaelas.com) · [arko.arcaelas.com](https://arko.arcaelas.com/).
 
 © 2026 Arcaelas Insiders, LLC

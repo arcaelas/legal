@@ -21,7 +21,7 @@ Si tu sistema hace copias de seguridad automáticas (Google o iCloud), esas copi
 
 ## ¿Necesitas ayuda?
 
-Escríbenos a [miguel.guevara@arcaelas.com](mailto:miguel.guevara@arcaelas.com) · [arko.arcaelas.com](https://arko.arcaelas.com/).
+Escríbenos a [com.arcaelas.valhalla@arcaelas.com](mailto:com.arcaelas.valhalla@arcaelas.com) · [arko.arcaelas.com](https://arko.arcaelas.com/).
 
 ---
 
@@ -42,6 +42,6 @@ If your system makes automatic backups (Google or iCloud), those backups are man
 
 ## Need help?
 
-Email us at [miguel.guevara@arcaelas.com](mailto:miguel.guevara@arcaelas.com) · [arko.arcaelas.com](https://arko.arcaelas.com/).
+Email us at [com.arcaelas.valhalla@arcaelas.com](mailto:com.arcaelas.valhalla@arcaelas.com) · [arko.arcaelas.com](https://arko.arcaelas.com/).
 
 © 2026 Arcaelas Insiders, LLC

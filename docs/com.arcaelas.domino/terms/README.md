@@ -67,7 +67,7 @@ Si actualizamos estos términos, publicaremos la nueva versión en esta misma di
 
 ## Contacto
 
-Para cualquier pregunta sobre estos términos: [miguel.guevara@arcaelas.com](mailto:miguel.guevara@arcaelas.com) · [arko.arcaelas.com](https://arko.arcaelas.com/).
+Para cualquier pregunta sobre estos términos: [com.arcaelas.domino@arcaelas.com](mailto:com.arcaelas.domino@arcaelas.com) · [arko.arcaelas.com](https://arko.arcaelas.com/).
 
 ---
 
@@ -134,4 +134,4 @@ If we update these terms, we'll publish the new version at this same URL and upd
 
 ## Contact
 
-For any question about these terms: [miguel.guevara@arcaelas.com](mailto:miguel.guevara@arcaelas.com) · [arko.arcaelas.com](https://arko.arcaelas.com/).
+For any question about these terms: [com.arcaelas.domino@arcaelas.com](mailto:com.arcaelas.domino@arcaelas.com) · [arko.arcaelas.com](https://arko.arcaelas.com/).

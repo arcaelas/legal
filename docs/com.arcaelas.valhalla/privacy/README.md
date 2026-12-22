@@ -65,7 +65,7 @@ Si actualizamos esta política, publicaremos la nueva versión en esta misma dir
 
 ## Contacto
 
-Para cualquier pregunta sobre esta política: [miguel.guevara@arcaelas.com](mailto:miguel.guevara@arcaelas.com) · [arko.arcaelas.com](https://arko.arcaelas.com/).
+Para cualquier pregunta sobre esta política: [com.arcaelas.valhalla@arcaelas.com](mailto:com.arcaelas.valhalla@arcaelas.com) · [arko.arcaelas.com](https://arko.arcaelas.com/).
 
 ---
 
@@ -130,4 +130,4 @@ If we update this policy, we'll publish the new version at this same URL and upd
 
 ## Contact
 
-For any question about this policy: [miguel.guevara@arcaelas.com](mailto:miguel.guevara@arcaelas.com) · [arko.arcaelas.com](https://arko.arcaelas.com/).
+For any question about this policy: [com.arcaelas.valhalla@arcaelas.com](mailto:com.arcaelas.valhalla@arcaelas.com) · [arko.arcaelas.com](https://arko.arcaelas.com/).

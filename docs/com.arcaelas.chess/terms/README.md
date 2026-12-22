@@ -71,7 +71,7 @@ Estos términos se rigen por las leyes de la República de Chile. Cualquier cont
 
 ## Contacto
 
-Para cualquier pregunta sobre estos términos: [miguel.guevara@arcaelas.com](mailto:miguel.guevara@arcaelas.com) · [arko.arcaelas.com](https://arko.arcaelas.com/).
+Para cualquier pregunta sobre estos términos: [com.arcaelas.chess@arcaelas.com](mailto:com.arcaelas.chess@arcaelas.com) · [arko.arcaelas.com](https://arko.arcaelas.com/).
 
 ---
 
@@ -142,4 +142,4 @@ These terms are governed by the laws of the Republic of Chile. Any dispute will 
 
 ## Contact
 
-For any question about these terms: [miguel.guevara@arcaelas.com](mailto:miguel.guevara@arcaelas.com) · [arko.arcaelas.com](https://arko.arcaelas.com/).
+For any question about these terms: [com.arcaelas.chess@arcaelas.com](mailto:com.arcaelas.chess@arcaelas.com) · [arko.arcaelas.com](https://arko.arcaelas.com/).
