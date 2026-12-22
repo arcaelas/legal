@@ -1,18 +1,18 @@
 ---
-title: Política de Privacidad — Las Arepas: Rush
+title: Política de Privacidad — Las arepas: Rush
 ---
 
 [← Arcaelas Legal](../../)
 
-# Política de Privacidad — Las Arepas: Rush
+# Política de Privacidad — Las arepas: Rush
 
 Vigente desde el 21 de diciembre de 2026.
 
-> **TL;DR:** Las Arepas: Rush es un juego móvil gratuito con compras integradas opcionales no consumibles (`infinite_lives`, `premium` y `premium_upgrade`) y anuncios (intersticiales entre niveles y videos con recompensa opcionales para pistas) servidos por Google AdMob. Usamos Firebase (Analytics, Crashlytics y Remote Config) para estabilidad, diagnóstico de fallos y configuración remota. Si decides iniciar sesión en Google Play Juegos, tu progreso se respalda en la nube; también puedes jugar sin iniciar sesión usando solo el almacenamiento local de tu dispositivo.
+> **TL;DR:** Las arepas: Rush es un juego móvil gratuito con compras integradas opcionales no consumibles (`infinite_lives`, `premium` y `premium_upgrade`) y anuncios (intersticiales entre niveles y videos con recompensa opcionales para pistas) servidos por Google AdMob. Usamos Firebase (Analytics, Crashlytics y Remote Config) para estabilidad, diagnóstico de fallos y configuración remota. Si decides iniciar sesión en Google Play Juegos, tu progreso se respalda en la nube; también puedes jugar sin iniciar sesión usando solo el almacenamiento local de tu dispositivo.
 
 ## Quiénes somos
 
-Las Arepas: Rush (paquete `com.arcaelas.areparush`) es un videojuego móvil publicado exclusivamente por **Arcaelas Insiders, LLC** (Florida, Estados Unidos). Esta política describe cómo se recopilan, usan y protegen los datos cuando juegas en Android o iOS.
+Las arepas: Rush (paquete `com.arcaelas.areparush`) es un videojuego móvil publicado exclusivamente por **Arcaelas Insiders, LLC** (Florida, Estados Unidos). Esta política describe cómo se recopilan, usan y protegen los datos cuando juegas en Android o iOS.
 
 ## Qué datos recopilamos y qué servicios usamos
 
@@ -91,15 +91,15 @@ Para cualquier consulta sobre privacidad: [com.arcaelas.areparush@arcaelas.com](
 
 ---
 
-# Privacy Policy — Las Arepas: Rush
+# Privacy Policy — Las arepas: Rush
 
 Effective December 21, 2026.
 
-> **TL;DR:** Las Arepas: Rush is a free mobile game with optional non-consumable in-app purchases (`infinite_lives`, `premium`, and `premium_upgrade`) and ads (interstitials after completing levels and optional user-initiated rewarded videos for hints) served by Google AdMob. We use Firebase (Analytics, Crashlytics, and Remote Config) for stability, crash diagnostics, and remote configuration. If you choose to sign in to Google Play Games Services, your progress syncs to the cloud; you can also play offline using local device storage.
+> **TL;DR:** Las arepas: Rush is a free mobile game with optional non-consumable in-app purchases (`infinite_lives`, `premium`, and `premium_upgrade`) and ads (interstitials after completing levels and optional user-initiated rewarded videos for hints) served by Google AdMob. We use Firebase (Analytics, Crashlytics, and Remote Config) for stability, crash diagnostics, and remote configuration. If you choose to sign in to Google Play Games Services, your progress syncs to the cloud; you can also play offline using local device storage.
 
 ## Who we are
 
-Arepa Rush (package `com.arcaelas.areparush`) is a mobile game published exclusively by **Arcaelas Insiders, LLC** (Florida, United States). This policy explains how data is collected, used, and protected when you play on Android or iOS.
+Las arepas: Rush (package `com.arcaelas.areparush`) is a mobile game published exclusively by **Arcaelas Insiders, LLC** (Florida, United States). This policy explains how data is collected, used, and protected when you play on Android or iOS.
 
 ## What data we collect and services we use
 
