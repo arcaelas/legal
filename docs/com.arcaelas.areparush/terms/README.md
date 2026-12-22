@@ -1,14 +1,14 @@
 ---
-title: Términos y Condiciones — Arepa Rush
+title: Términos y Condiciones — Las arepas: Rush
 ---
 
 [← Arcaelas Legal](../../)
 
-# Términos y Condiciones — Arepa Rush
+# Términos y Condiciones — Las arepas: Rush
 
 Vigentes desde el 21 de diciembre de 2026.
 
-Estos términos regulan el uso de Arepa Rush (paquete `com.arcaelas.areparush`), un videojuego móvil gratuito publicado exclusivamente por **Arcaelas Insiders, LLC** (Florida, Estados Unidos). Al descargar, instalar o usar el juego, aceptas estos términos. Si no estás de acuerdo, no lo uses.
+Estos términos regulan el uso de Las arepas: Rush (paquete `com.arcaelas.areparush`), un videojuego móvil gratuito publicado exclusivamente por **Arcaelas Insiders, LLC** (Florida, Estados Unidos). Al descargar, instalar o usar el juego, aceptas estos términos. Si no estás de acuerdo, no lo uses.
 
 ## Licencia de uso
 
@@ -23,9 +23,9 @@ No puedes:
 
 ## El juego
 
-Arepa Rush es un juego móvil de puzles y fusión de ingredientes inspirado en la gastronomía venezolana. Las vidas, puntuaciones, estrellas, recetas y demás elementos del juego son ficticios y no tienen valor monetario real.
+Las arepas: Rush es un juego móvil de puzles y fusión de ingredientes inspirado en la gastronomía venezolana. Las vidas, puntuaciones, estrellas, recetas y demás elementos del juego son ficticios y no tienen valor monetario real.
 
-Arepa Rush es gratuito para descargar y jugar. Incluye anuncios intersticiales al completar niveles (desactivados para usuarios Premium) y videos publicitarios con recompensa opcionales iniciados únicamente por el usuario para obtener pistas, servidos por Google AdMob.
+Las arepas: Rush es gratuito para descargar y jugar. Incluye anuncios intersticiales al completar niveles (desactivados para usuarios Premium) y videos publicitarios con recompensa opcionales iniciados únicamente por el usuario para obtener pistas, servidos por Google AdMob.
 
 ## Compras integradas
 
@@ -57,11 +57,11 @@ Para cualquier consulta: [com.arcaelas.areparush@arcaelas.com](mailto:com.arcael
 
 ---
 
-# Terms and Conditions — Arepa Rush
+# Terms and Conditions — Las arepas: Rush
 
 Effective December 21, 2026.
 
-These terms govern the use of Arepa Rush (package `com.arcaelas.areparush`), a free mobile game published exclusively by **Arcaelas Insiders, LLC** (Florida, United States). By downloading, installing, or using the game, you agree to these terms.
+These terms govern the use of Las arepas: Rush (package `com.arcaelas.areparush`), a free mobile game published exclusively by **Arcaelas Insiders, LLC** (Florida, United States). By downloading, installing, or using the game, you agree to these terms.
 
 ## License
 
@@ -69,7 +69,7 @@ We grant you a personal, non-exclusive, non-transferable, revocable license to i
 
 ## The game
 
-Arepa Rush is a Venezuelan cuisine puzzle and ingredient-merge game. Lives, scores, stars, recipes, and other in-game elements have no real-world monetary value. The game displays interstitial ads after completing levels (disabled for Premium users) and optional user-initiated rewarded video ads for hints, served by Google AdMob.
+Las arepas: Rush is a Venezuelan cuisine puzzle and ingredient-merge game. Lives, scores, stars, recipes, and other in-game elements have no real-world monetary value. The game displays interstitial ads after completing levels (disabled for Premium users) and optional user-initiated rewarded video ads for hints, served by Google AdMob.
 
 ## In-app purchases
 

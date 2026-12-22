@@ -1,12 +1,12 @@
 ---
-title: Soporte — Arepa Rush
+title: Soporte — Las arepas: Rush
 ---
 
 [← Arcaelas Legal](../../)
 
-# Soporte — Arepa Rush
+# Soporte — Las arepas: Rush
 
-¿Necesitas ayuda con Arepa Rush? Escríbenos a [com.arcaelas.areparush@arcaelas.com](mailto:com.arcaelas.areparush@arcaelas.com). Indícanos qué ocurrió, el modelo de tu dispositivo y la versión de su sistema operativo.
+¿Necesitas ayuda con Las arepas: Rush? Escríbenos a [com.arcaelas.areparush@arcaelas.com](mailto:com.arcaelas.areparush@arcaelas.com). Indícanos qué ocurrió, el modelo de tu dispositivo y la versión de su sistema operativo.
 
 ## Preguntas frecuentes
 
@@ -28,9 +28,9 @@ Abre la Tienda dentro del juego y toca el botón de **Restaurar compras** con la
 
 ---
 
-# Support — Arepa Rush
+# Support — Las arepas: Rush
 
-Need help with Arepa Rush? Write to us at [com.arcaelas.areparush@arcaelas.com](mailto:com.arcaelas.areparush@arcaelas.com). Include what happened, your device model, and your operating system version.
+Need help with Las arepas: Rush? Write to us at [com.arcaelas.areparush@arcaelas.com](mailto:com.arcaelas.areparush@arcaelas.com). Include what happened, your device model, and your operating system version.
 
 ## Frequently asked questions
 
