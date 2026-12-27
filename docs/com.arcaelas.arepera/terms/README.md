@@ -6,9 +6,9 @@ title: Términos y Condiciones — La Arepera
 
 # Términos y Condiciones — La Arepera
 
-Vigentes desde el 9 de diciembre de 2026.
+Vigentes desde el 27 de diciembre de 2026.
 
-Estos términos regulan el uso de La Arepera (paquete `com.arcaelas.arepera`), un juego móvil (gratuito en Android y de pago de $0.99 USD en iOS) publicado exclusivamente por **Arcaelas Insiders, LLC** (Florida, Estados Unidos). Al descargar, instalar o usar el juego, aceptas estos términos. Si no estás de acuerdo, no lo uses.
+Estos términos regulan el uso de La Arepera (paquete `com.arcaelas.arepera`), un juego móvil gratuito en Android y iOS, publicado exclusivamente por **Arcaelas Insiders, LLC** (Florida, Estados Unidos). Al descargar, instalar o usar el juego, aceptas estos términos. Si no estás de acuerdo, no lo uses.
 
 ## Licencia de uso
 
@@ -18,7 +18,7 @@ No puedes:
 
 - Vender, alquilar, sublicenciar ni distribuir el juego o partes de él.
 - Copiar, modificar, descompilar o aplicar ingeniería inversa al juego, salvo en la medida en que la ley lo permita expresamente.
-- Usar trucos, programas de terceros o fallas del juego para obtener billetes, diamantes, niveles, logros o puntajes que no ganaste legítimamente, ni alterar las tablas de clasificación.
+- Usar trucos, programas de terceros o fallas del juego para obtener billetes, diamantes o niveles que no ganaste legítimamente.
 - Vender, comprar o intercambiar fuera del juego los billetes, diamantes o el progreso del juego.
 - Usar el juego para fines ilegales.
 
@@ -26,19 +26,19 @@ No puedes:
 
 La Arepera es un juego de gestión en el que cosechas, preparas y vendes arepas, construyes tu local y contratas empleados. Los billetes, diamantes, empleados, sus niveles, las mejoras y cualquier otro elemento del juego son ficticios: no tienen valor monetario real, no se pueden canjear por dinero ni por bienes reales y solo tienen validez dentro del juego. Los nombres y personajes del juego son ficticios.
 
-La Arepera es gratuita para descargar y jugar en Android, y tiene un costo de descarga de $0.99 USD en iOS (App Store). Ofrece videos publicitarios con recompensa opcionales e iniciados únicamente por el usuario, servidos por Google AdMob tanto en Android como en iOS: solo se muestran cuando tú lo solicitas y, al completarlos, recibes una recompensa de diamantes dentro del juego según los límites dinámicos vigentes. Si cierras el video antes de terminar o no hay un anuncio disponible, no se otorga recompensa.
+La Arepera es gratuita en Android y iOS y muestra anuncios de Google AdMob. Los videos con recompensa son opcionales: solo se muestran cuando tú lo solicitas y, al completarlos, recibes diamantes dentro del juego, en una cantidad que se elige al azar entre los valores vigentes. Si cierras el video antes de terminar o no hay un anuncio disponible, no se otorga recompensa. Además, puede aparecer un anuncio de pantalla completa al abrir un local nuevo, que no da recompensa.
 
 ## Compras integradas
 
-El juego incluye compras integradas opcionales de paquetes consumibles de diamantes (`diamonds_50` de 50 diamantes, `diamonds_100` de 100 diamantes y `diamonds_300` de 300 diamantes):
+El juego incluye compras integradas opcionales de paquetes consumibles de 100, 300, 500 y 1000 diamantes (`diamonds_100`, `diamonds_300`, `diamonds_500` y `diamonds_1000`). La Tienda del juego muestra los que están disponibles en tu dispositivo, con el precio de tu tienda de aplicaciones:
 
 - Todas las compras de bienes digitales se procesan exclusivamente mediante **Google Play Billing** (Android) y **Apple StoreKit** (iOS). No se acepta Apple Pay ni Google Pay de forma directa para bienes digitales.
-- Arcaelas Insiders, LLC nunca recibe ni almacena datos de tarjetas de pago. El juego almacena localmente tokens de compra únicamente para garantizar la entrega idempotente de los diamantes adquiridos.
+- Arcaelas Insiders, LLC nunca recibe ni almacena datos de tarjetas de pago. El juego guarda en el dispositivo los identificadores de las compras ya entregadas únicamente para no acreditarlas dos veces.
 - Los paquetes de diamantes son artículos consumibles virtuales sin valor fuera del juego y no son reembolsables, salvo en los casos y bajo las políticas de reembolso aplicables de Google Play o Apple App Store.
 
 ## Servicios de juego y guardado en la nube
 
-El inicio de sesión en **Google Play Games Services** (Android) o **Apple Game Center / iCloud Saved Games** (iOS) es opcional y se rige por las condiciones de Google y de Apple. Si inicias sesión, tu progreso, logros y puntajes se sincronizan con esos servicios. También puedes jugar sin iniciar sesión utilizando únicamente el almacenamiento local del dispositivo (`Preferences`). Podemos corregir o eliminar puntajes obtenidos mediante trucos o fallas del juego.
+Vincular tu partida con **Google Play Juegos** (Android) o **Apple Game Center / iCloud** (iOS) es opcional y se rige por las condiciones de Google y de Apple. Si la vinculas, tu progreso se guarda también en ese servicio. Si la desvinculas, el juego la sube a la nube y la borra de tu dispositivo. La opción **Borrar mis datos** borra solo la partida del dispositivo; la copia de la nube se elimina desde tu cuenta, como explica la [página de eliminación de datos](../deletion/). También puedes jugar sin vincularla: en ese caso tu progreso queda únicamente en el dispositivo, no entra en las copias de seguridad del sistema y se pierde si desinstalas el juego o cambias de dispositivo.
 
 ## Propiedad intelectual
 
@@ -54,7 +54,7 @@ Si descargaste el juego desde Google Play, también se aplican las condiciones d
 
 ## Actualizaciones y cambios en el juego
 
-Podemos actualizar el juego para corregir errores, mejorarlo, equilibrar su economía (incluidos los límites dinámicos de recompensas) o cumplir con requisitos de las tiendas o de la ley. Los precios dentro del juego, las cantidades y el funcionamiento de sus elementos pueden cambiar, y algunas funciones pueden dejar de estar disponibles.
+Podemos actualizar el juego para corregir errores, mejorarlo, equilibrar su economía (incluidos los diamantes que da un video) o cumplir con requisitos de las tiendas o de la ley. Los precios dentro del juego, las cantidades y el funcionamiento de sus elementos pueden cambiar, y algunas funciones pueden dejar de estar disponibles.
 
 ## Sin garantías
 
@@ -84,9 +84,9 @@ Para cualquier consulta sobre estos términos: [com.arcaelas.arepera@arcaelas.co
 
 # Terms and Conditions — La Arepera
 
-Effective December 9, 2026.
+Effective December 27, 2026.
 
-These terms govern the use of La Arepera (package `com.arcaelas.arepera`), a mobile game (free on Android and $0.99 USD on iOS) published exclusively by **Arcaelas Insiders, LLC** (Florida, United States). By downloading, installing, or using the game, you accept these terms. If you do not agree, do not use it.
+These terms govern the use of La Arepera (package `com.arcaelas.arepera`), a mobile game, free on Android and iOS, published exclusively by **Arcaelas Insiders, LLC** (Florida, United States). By downloading, installing, or using the game, you accept these terms. If you do not agree, do not use it.
 
 ## License
 
@@ -96,7 +96,7 @@ You may not:
 
 - Sell, rent, sublicense, or distribute the game or any part of it.
 - Copy, modify, decompile, or reverse engineer the game, except to the extent expressly permitted by law.
-- Use cheats, third-party software, or game bugs to obtain cash, diamonds, levels, achievements, or scores you did not earn legitimately, or tamper with leaderboards.
+- Use cheats, third-party software, or game bugs to obtain cash, diamonds, or levels you did not earn legitimately.
 - Sell, buy, or trade the game's cash, diamonds, or progress outside the game.
 - Use the game for illegal purposes.
 
@@ -104,19 +104,19 @@ You may not:
 
 La Arepera is a management game in which you harvest, prepare, and sell arepas, build your shop, and hire employees. Cash, diamonds, employees, their levels, upgrades, and any other game items are fictional: they have no real-world monetary value, cannot be exchanged for money or real goods, and are valid only inside the game. The game's names and characters are fictional.
 
-La Arepera is free to download and play on Android and costs $0.99 USD to download on iOS (App Store). It offers optional, user-initiated rewarded video ads served by Google AdMob on both Android and iOS: ads are shown only when you request one and, upon completion, you receive an in-game diamond reward subject to active dynamic limits. If you close the video before it ends or no ad is available, no reward is granted.
+La Arepera is free on Android and iOS and shows Google AdMob ads. Rewarded videos are optional: they are shown only when you request one and, upon completion, you receive in-game diamonds, in an amount chosen at random among the current values. If you close the video before it ends or no ad is available, no reward is granted. In addition, a full-screen ad may appear when you open a new shop; it gives no reward.
 
 ## In-app purchases
 
-The game includes optional consumable diamond pack in-app purchases (`diamonds_50` for 50 diamonds, `diamonds_100` for 100 diamonds, and `diamonds_300` for 300 diamonds):
+The game includes optional in-app purchases of consumable packs of 100, 300, 500, and 1000 diamonds (`diamonds_100`, `diamonds_300`, `diamonds_500`, and `diamonds_1000`). The in-game Shop shows the ones available on your device, at the price of your app store:
 
 - All digital goods purchases are processed exclusively through **Google Play Billing** (Android) and **Apple StoreKit** (iOS). Apple Pay and Google Pay are not accepted directly for digital goods.
-- Arcaelas Insiders, LLC never receives or stores payment card data. The game stores local purchase tokens solely to ensure idempotent delivery of purchased diamonds.
+- Arcaelas Insiders, LLC never receives or stores payment card data. The game stores on the device the identifiers of purchases already delivered solely to avoid granting them twice.
 - Diamond packs are virtual consumable items with no value outside the game and are non-refundable, except as provided under applicable Google Play or Apple App Store refund policies.
 
 ## Game services and cloud save
 
-Signing in to **Google Play Games Services** (Android) or **Apple Game Center / iCloud Saved Games** (iOS) is optional and governed by Google's and Apple's terms. If you sign in, your progress, achievements, and scores sync with those services. You may also play without signing in using local-only storage (`Preferences`) on your device. We may correct or remove scores obtained through cheats or game bugs.
+Linking your game with **Google Play Games** (Android) or **Apple Game Center / iCloud** (iOS) is optional and governed by Google's and Apple's terms. If you link it, your progress is also saved in that service. If you unlink it, the game uploads it to the cloud and erases it from your device. The **Delete my data** option erases only the game on the device; the cloud copy is deleted from your account, as explained on the [data deletion page](../deletion/). You may also play without linking it: your progress then stays only on the device, is not part of system backups, and is lost if you uninstall the game or change devices.
 
 ## Intellectual property
 
@@ -132,7 +132,7 @@ If you downloaded the game from Google Play, Google Play's terms also apply. If 
 
 ## Updates and changes to the game
 
-We may update the game to fix bugs, improve performance, rebalance its economy (including dynamic reward limits), or meet store or legal requirements. In-game prices, quantities, and item behavior may change, and some features may be discontinued.
+We may update the game to fix bugs, improve performance, rebalance its economy (including the diamonds a video gives), or meet store or legal requirements. In-game prices, quantities, and item behavior may change, and some features may be discontinued.
 
 ## No warranties
 
