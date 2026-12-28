@@ -8,7 +8,7 @@ title: Política de Privacidad — La Arepera
 
 Vigente desde el 27 de diciembre de 2026.
 
-> **TL;DR:** La Arepera es un juego móvil gratuito en Android y iOS, con compras integradas opcionales de paquetes de diamantes y anuncios de Google AdMob: videos con recompensa opcionales y un anuncio de pantalla completa al abrir un local nuevo. Usamos Firebase (Analytics, Crashlytics y Remote Config) para estabilidad, diagnóstico de fallos y configuración remota. Si decides vincular Google Play Juegos o Apple Game Center / iCloud, tu progreso se guarda también en ese servicio; si no, se queda solo en tu dispositivo.
+> **TL;DR:** La Arepera es un juego móvil gratuito en Android y iOS, con compras integradas opcionales (paquetes de diamantes y Eliminar anuncios) y anuncios de Google AdMob: videos con recompensa opcionales y anuncios de pantalla completa cada cierto tiempo de juego y al abrir un local nuevo. Usamos Firebase (Analytics, Crashlytics y Remote Config) para estabilidad, diagnóstico de fallos y configuración remota. Si decides vincular Google Play Juegos o Apple Game Center / iCloud, tu progreso se guarda también en ese servicio; si no, se queda solo en tu dispositivo.
 
 ## Quiénes somos
 
@@ -20,7 +20,9 @@ Arcaelas Insiders, LLC no opera servidores propios de cuentas de usuario ni soli
 
 ### 1. Compras integradas (Google Play Billing y Apple StoreKit)
 
-El juego ofrece paquetes consumibles opcionales de 100, 300, 500 y 1000 diamantes (`diamonds_100`, `diamonds_300`, `diamonds_500` y `diamonds_1000`). La Tienda del juego muestra los que están disponibles en tu dispositivo, con el precio que fija tu tienda de aplicaciones.
+El juego ofrece paquetes consumibles opcionales de 300, 500 y 1000 diamantes (`diamonds_300`, `diamonds_500` y `diamonds_1000`). La Tienda del juego muestra los que están disponibles en tu dispositivo, con el precio que fija tu tienda de aplicaciones.
+
+También ofrece **Eliminar anuncios** (`remove_ads`), una compra única y no consumible que quita los anuncios de pantalla completa e incluye 2000 diamantes, que se entregan una sola vez. Los videos con recompensa siguen disponibles si decides verlos. Puedes recuperarla con la opción de restaurar compras de la Tienda.
 
 - Todas las compras de bienes digitales se procesan exclusivamente a través de **Google Play Billing** en Android y **Apple StoreKit** en iOS. No se utiliza Apple Pay ni Google Pay de forma directa para bienes digitales.
 - Arcaelas Insiders, LLC nunca recibe ni almacena datos de tarjetas bancarias ni información financiera de pago.
@@ -31,7 +33,7 @@ El juego ofrece paquetes consumibles opcionales de 100, 300, 500 y 1000 diamante
 El juego muestra dos tipos de anuncios, tanto en Android como en iOS:
 
 - **Videos con recompensa:** son opcionales y solo aparecen cuando tocas la opción correspondiente, por ejemplo para obtener diamantes.
-- **Anuncios intersticiales:** son anuncios de pantalla completa que pueden aparecer al abrir un local nuevo, sin que los solicites. Puedes cerrarlos y no dan recompensa.
+- **Anuncios intersticiales:** son anuncios de pantalla completa que aparecen cada cierto tiempo de juego, tras una cuenta regresiva, y que también pueden aparecer al abrir un local nuevo, sin que los solicites. Puedes cerrarlos y no dan recompensa. Dejan de mostrarse con la compra **Eliminar anuncios**.
 
 Sobre ambos:
 
@@ -117,7 +119,7 @@ Para cualquier consulta sobre privacidad: [com.arcaelas.arepera@arcaelas.com](ma
 
 Effective December 27, 2026.
 
-> **TL;DR:** La Arepera is a mobile game, free on Android and iOS, with optional diamond pack in-app purchases and ads served by Google AdMob: optional rewarded videos and a full-screen ad when you open a new shop. We use Firebase (Analytics, Crashlytics, and Remote Config) for stability, crash diagnostics, and remote configuration. If you choose to link Google Play Games or Apple Game Center / iCloud, your progress is also saved in that service; otherwise it stays only on your device.
+> **TL;DR:** La Arepera is a mobile game, free on Android and iOS, with optional in-app purchases (diamond packs and Remove ads) and ads served by Google AdMob: optional rewarded videos and full-screen ads periodically during play and when you open a new shop. We use Firebase (Analytics, Crashlytics, and Remote Config) for stability, crash diagnostics, and remote configuration. If you choose to link Google Play Games or Apple Game Center / iCloud, your progress is also saved in that service; otherwise it stays only on your device.
 
 ## Who we are
 
@@ -129,7 +131,9 @@ Arcaelas Insiders, LLC does not operate proprietary user-account servers and doe
 
 ### 1. In-app purchases (Google Play Billing and Apple StoreKit)
 
-The game offers optional consumable packs of 100, 300, 500, and 1000 diamonds (`diamonds_100`, `diamonds_300`, `diamonds_500`, and `diamonds_1000`). The in-game Shop shows the ones available on your device, at the price set by your app store.
+The game offers optional consumable packs of 300, 500, and 1000 diamonds (`diamonds_300`, `diamonds_500`, and `diamonds_1000`). The in-game Shop shows the ones available on your device, at the price set by your app store.
+
+It also offers **Remove ads** (`remove_ads`), a one-time, non-consumable purchase that removes the full-screen ads and includes 2,000 diamonds, delivered only once. Rewarded videos remain available if you choose to watch them. You can recover it with the restore purchases option in the Shop.
 
 - All digital goods purchases are processed exclusively through **Google Play Billing** on Android and **Apple StoreKit** on iOS. Apple Pay and Google Pay are not used directly for digital goods.
 - Arcaelas Insiders, LLC never receives or stores payment card details or financial payment credentials.
@@ -140,7 +144,7 @@ The game offers optional consumable packs of 100, 300, 500, and 1000 diamonds (`
 The game shows two kinds of ads on both Android and iOS:
 
 - **Rewarded videos:** they are optional and appear only when you tap the corresponding option, for example to get diamonds.
-- **Interstitial ads:** full-screen ads that may appear when you open a new shop, without you requesting them. You can close them, and they give no reward.
+- **Interstitial ads:** full-screen ads that appear periodically during play, after a countdown, and that may also appear when you open a new shop, without you requesting them. You can close them, and they give no reward. They stop with the **Remove ads** purchase.
 
 For both kinds:
 

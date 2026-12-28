@@ -26,15 +26,16 @@ No puedes:
 
 La Arepera es un juego de gestión en el que cosechas, preparas y vendes arepas, construyes tu local y contratas empleados. Los billetes, diamantes, empleados, sus niveles, las mejoras y cualquier otro elemento del juego son ficticios: no tienen valor monetario real, no se pueden canjear por dinero ni por bienes reales y solo tienen validez dentro del juego. Los nombres y personajes del juego son ficticios.
 
-La Arepera es gratuita en Android y iOS y muestra anuncios de Google AdMob. Los videos con recompensa son opcionales: solo se muestran cuando tú lo solicitas y, al completarlos, recibes diamantes dentro del juego, en una cantidad que se elige al azar entre los valores vigentes. Si cierras el video antes de terminar o no hay un anuncio disponible, no se otorga recompensa. Además, puede aparecer un anuncio de pantalla completa al abrir un local nuevo, que no da recompensa.
+La Arepera es gratuita en Android y iOS y muestra anuncios de Google AdMob. Los videos con recompensa son opcionales: solo se muestran cuando tú lo solicitas y, al completarlos, recibes diamantes dentro del juego, en una cantidad que se elige al azar entre los valores vigentes. Si cierras el video antes de terminar o no hay un anuncio disponible, no se otorga recompensa. Además, cada cierto tiempo de juego aparece un anuncio de pantalla completa, tras una cuenta regresiva, y puede aparecer otro al abrir un local nuevo; no dan recompensa y dejan de mostrarse con la compra **Eliminar anuncios**.
 
 ## Compras integradas
 
-El juego incluye compras integradas opcionales de paquetes consumibles de 100, 300, 500 y 1000 diamantes (`diamonds_100`, `diamonds_300`, `diamonds_500` y `diamonds_1000`). La Tienda del juego muestra los que están disponibles en tu dispositivo, con el precio de tu tienda de aplicaciones:
+El juego incluye compras integradas opcionales: paquetes consumibles de 300, 500 y 1000 diamantes (`diamonds_300`, `diamonds_500` y `diamonds_1000`) y **Eliminar anuncios** (`remove_ads`), una compra única y no consumible que quita los anuncios de pantalla completa e incluye 2000 diamantes, que se entregan una sola vez. La Tienda del juego muestra los que están disponibles en tu dispositivo, con el precio de tu tienda de aplicaciones:
 
 - Todas las compras de bienes digitales se procesan exclusivamente mediante **Google Play Billing** (Android) y **Apple StoreKit** (iOS). No se acepta Apple Pay ni Google Pay de forma directa para bienes digitales.
 - Arcaelas Insiders, LLC nunca recibe ni almacena datos de tarjetas de pago. El juego guarda en el dispositivo los identificadores de las compras ya entregadas únicamente para no acreditarlas dos veces.
 - Los paquetes de diamantes son artículos consumibles virtuales sin valor fuera del juego y no son reembolsables, salvo en los casos y bajo las políticas de reembolso aplicables de Google Play o Apple App Store.
+- **Eliminar anuncios** no quita los videos con recompensa, que solo se muestran cuando los pides, y se puede recuperar con la opción de restaurar compras de la Tienda. Sus reembolsos siguen las políticas de Google Play o Apple App Store.
 
 ## Servicios de juego y guardado en la nube
 
@@ -104,15 +105,16 @@ You may not:
 
 La Arepera is a management game in which you harvest, prepare, and sell arepas, build your shop, and hire employees. Cash, diamonds, employees, their levels, upgrades, and any other game items are fictional: they have no real-world monetary value, cannot be exchanged for money or real goods, and are valid only inside the game. The game's names and characters are fictional.
 
-La Arepera is free on Android and iOS and shows Google AdMob ads. Rewarded videos are optional: they are shown only when you request one and, upon completion, you receive in-game diamonds, in an amount chosen at random among the current values. If you close the video before it ends or no ad is available, no reward is granted. In addition, a full-screen ad may appear when you open a new shop; it gives no reward.
+La Arepera is free on Android and iOS and shows Google AdMob ads. Rewarded videos are optional: they are shown only when you request one and, upon completion, you receive in-game diamonds, in an amount chosen at random among the current values. If you close the video before it ends or no ad is available, no reward is granted. In addition, a full-screen ad appears periodically during play, after a countdown, and another may appear when you open a new shop; they give no reward and stop with the **Remove ads** purchase.
 
 ## In-app purchases
 
-The game includes optional in-app purchases of consumable packs of 100, 300, 500, and 1000 diamonds (`diamonds_100`, `diamonds_300`, `diamonds_500`, and `diamonds_1000`). The in-game Shop shows the ones available on your device, at the price of your app store:
+The game includes optional in-app purchases: consumable packs of 300, 500, and 1000 diamonds (`diamonds_300`, `diamonds_500`, and `diamonds_1000`) and **Remove ads** (`remove_ads`), a one-time, non-consumable purchase that removes the full-screen ads and includes 2,000 diamonds, delivered only once. The in-game Shop shows the ones available on your device, at the price of your app store:
 
 - All digital goods purchases are processed exclusively through **Google Play Billing** (Android) and **Apple StoreKit** (iOS). Apple Pay and Google Pay are not accepted directly for digital goods.
 - Arcaelas Insiders, LLC never receives or stores payment card data. The game stores on the device the identifiers of purchases already delivered solely to avoid granting them twice.
 - Diamond packs are virtual consumable items with no value outside the game and are non-refundable, except as provided under applicable Google Play or Apple App Store refund policies.
+- **Remove ads** does not remove rewarded videos, which are shown only when you request them, and it can be recovered with the restore purchases option in the Shop. Its refunds follow Google Play or Apple App Store policies.
 
 ## Game services and cloud save
 
