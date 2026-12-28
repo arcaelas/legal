@@ -6,17 +6,19 @@ title: Eliminación de datos — La Arepera
 
 # Eliminación de datos — La Arepera
 
-Última actualización: 27 de diciembre de 2026.
+Última actualización: 28 de diciembre de 2026.
 
 > La Arepera no tiene cuentas propias ni servidores propios de usuario. Tu progreso se guarda en tu dispositivo y, si decidiste vincularlo, también en Google Play Juegos (Android) o iCloud (iOS). Son dos copias distintas: para eliminar todo, borra la de tu dispositivo (paso 1 o 2) y después la de la nube (paso 3 o 4).
 
 ## 1. Borrar los datos de tu dispositivo desde el juego
 
-En **Ajustes → Acerca de → Borrar mis datos**, confirma con **Borrar todo**:
+Desde la versión 1.8.0, en **Ajustes → Acerca de → Borrar mis datos**, confirma con **Borrar todo**:
 
 - Se borra tu partida de este dispositivo: progreso, locales, la copia de respaldo local y las copias de partidas que salieron de él.
 - Si vinculaste **Google Play Juegos** (Android) o **Game Center / iCloud** (iOS), el dispositivo se desvincula.
 - **La partida guardada en la nube no se borra.** Si vuelves a vincular la misma cuenta, el juego te la ofrece. Para eliminarla, sigue el paso 3 (Android) o el paso 4 (iOS).
+
+> **Versiones anteriores a la 1.8.0:** la opción está en **Ajustes → Más → Borrar mis datos** y, si vinculaste tu partida, **también borra la copia de la nube**; por eso necesita conexión y, si no la hay, no borra nada y te pide intentarlo de nuevo. Lo demás de esta sección describe la versión 1.8.0 y las siguientes.
 
 Se conservan los ajustes de sonido, idioma y avisos y los identificadores de las compras ya entregadas, que evitan acreditarlas dos veces; para quitarlos también, sigue el paso 2. El historial de tus compras lo guardan Google Play y el App Store. El borrado es inmediato, funciona sin conexión y no se puede deshacer.
 
@@ -60,17 +62,19 @@ Si tienes problemas para eliminar tus datos o necesitas asistencia adicional, es
 
 # Data Deletion — La Arepera
 
-Last updated: December 27, 2026.
+Last updated: December 28, 2026.
 
 > La Arepera has no proprietary user accounts or proprietary user servers. Your progress is stored on your device and, if you chose to link it, also in Google Play Games (Android) or iCloud (iOS). These are two separate copies: to delete everything, erase the one on your device (step 1 or 2) and then the one in the cloud (step 3 or 4).
 
 ## 1. Delete the data on your device from the game
 
-Go to **Settings → About → Delete my data** and confirm with **Delete all**:
+Since version 1.8.0, go to **Settings → About → Delete my data** and confirm with **Delete all**:
 
 - Your game on this device is erased: progress, shops, the local backup copy, and the copies of games that left it.
 - If you linked **Google Play Games** (Android) or **Game Center / iCloud** (iOS), the device is unlinked.
 - **The game saved in the cloud is not deleted.** If you link the same account again, the game offers it to you. To delete it, follow step 3 (Android) or step 4 (iOS).
+
+> **Versions earlier than 1.8.0:** the option is in **Settings → More → Delete my data** and, if you linked your game, it **also deletes the cloud copy**; that is why it needs a connection and, without one, it deletes nothing and asks you to try again. The rest of this section describes version 1.8.0 and later.
 
 Your sound, language, and notification settings and the identifiers of purchases already delivered, which avoid granting them twice, are kept; to remove them too, follow step 2. Google Play and the App Store keep your purchase history. Deletion is immediate, works offline, and cannot be undone.
 

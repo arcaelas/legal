@@ -6,9 +6,9 @@ title: Política de Privacidad — La Arepera
 
 # Política de Privacidad — La Arepera
 
-Vigente desde el 27 de diciembre de 2026.
+Vigente desde el 28 de diciembre de 2026.
 
-> **TL;DR:** La Arepera es un juego móvil gratuito en Android y iOS, con compras integradas opcionales (paquetes de diamantes y Eliminar anuncios) y anuncios de Google AdMob: videos con recompensa opcionales y anuncios de pantalla completa cada cierto tiempo de juego y al abrir un local nuevo. Usamos Firebase (Analytics, Crashlytics y Remote Config) para estabilidad, diagnóstico de fallos y configuración remota. Si decides vincular Google Play Juegos o Apple Game Center / iCloud, tu progreso se guarda también en ese servicio; si no, se queda solo en tu dispositivo.
+> **TL;DR:** La Arepera es un juego móvil gratuito en Android y iOS, con compras integradas opcionales (paquetes de diamantes y Eliminar anuncios, que en iOS todavía no se venden) y anuncios de Google AdMob: videos con recompensa opcionales y anuncios de pantalla completa cada cierto tiempo de juego y al abrir un local nuevo. Usamos Firebase (Analytics, Crashlytics y Remote Config) para estabilidad, diagnóstico de fallos y configuración remota. Si decides vincular Google Play Juegos o Apple Game Center / iCloud, tu progreso se guarda también en ese servicio; si no, se queda solo en tu dispositivo.
 
 ## Quiénes somos
 
@@ -20,7 +20,7 @@ Arcaelas Insiders, LLC no opera servidores propios de cuentas de usuario ni soli
 
 ### 1. Compras integradas (Google Play Billing y Apple StoreKit)
 
-El juego ofrece paquetes consumibles opcionales de 300, 500 y 1000 diamantes (`diamonds_300`, `diamonds_500` y `diamonds_1000`). La Tienda del juego muestra los que están disponibles en tu dispositivo, con el precio que fija tu tienda de aplicaciones.
+El juego ofrece paquetes consumibles opcionales de 300, 500 y 1000 diamantes (`diamonds_300`, `diamonds_500` y `diamonds_1000`). La Tienda del juego muestra los que están disponibles en tu dispositivo, con el precio que fija tu tienda de aplicaciones. **En iOS todavía no se venden diamantes ni Eliminar anuncios:** allí los diamantes se ganan jugando y con videos opcionales.
 
 También ofrece **Eliminar anuncios** (`remove_ads`), una compra única y no consumible que quita los anuncios de pantalla completa e incluye 2000 diamantes, que se entregan una sola vez. Los videos con recompensa siguen disponibles si decides verlos. Puedes recuperarla con la opción de restaurar compras de la Tienda.
 
@@ -95,7 +95,7 @@ Arcaelas Insiders, LLC no vende datos personales. Los datos técnicos o de juego
 
 ## Retención y eliminación de datos
 
-Tu progreso local permanece en tu dispositivo mientras la app esté instalada. La opción **Borrar mis datos** del juego borra la partida del dispositivo y la desvincula, pero **no** borra la copia guardada en Google Play Juegos o iCloud, que se elimina desde tu cuenta de Google o de Apple. Los pasos para ambas están en la [página de eliminación de datos](../deletion/).
+Tu progreso local permanece en tu dispositivo mientras la app esté instalada. La opción **Borrar mis datos** del juego borra la partida del dispositivo y la desvincula, pero **no** borra la copia guardada en Google Play Juegos o iCloud, que se elimina desde tu cuenta de Google o de Apple. Así funciona desde la versión 1.8.0; en versiones anteriores, esa opción también borra la copia de la nube. Los pasos para ambas están en la [página de eliminación de datos](../deletion/).
 
 ## Menores de edad
 
@@ -117,9 +117,9 @@ Para cualquier consulta sobre privacidad: [com.arcaelas.arepera@arcaelas.com](ma
 
 # Privacy Policy — La Arepera
 
-Effective December 27, 2026.
+Effective December 28, 2026.
 
-> **TL;DR:** La Arepera is a mobile game, free on Android and iOS, with optional in-app purchases (diamond packs and Remove ads) and ads served by Google AdMob: optional rewarded videos and full-screen ads periodically during play and when you open a new shop. We use Firebase (Analytics, Crashlytics, and Remote Config) for stability, crash diagnostics, and remote configuration. If you choose to link Google Play Games or Apple Game Center / iCloud, your progress is also saved in that service; otherwise it stays only on your device.
+> **TL;DR:** La Arepera is a mobile game, free on Android and iOS, with optional in-app purchases (diamond packs and Remove ads, not sold on iOS yet) and ads served by Google AdMob: optional rewarded videos and full-screen ads periodically during play and when you open a new shop. We use Firebase (Analytics, Crashlytics, and Remote Config) for stability, crash diagnostics, and remote configuration. If you choose to link Google Play Games or Apple Game Center / iCloud, your progress is also saved in that service; otherwise it stays only on your device.
 
 ## Who we are
 
@@ -131,7 +131,7 @@ Arcaelas Insiders, LLC does not operate proprietary user-account servers and doe
 
 ### 1. In-app purchases (Google Play Billing and Apple StoreKit)
 
-The game offers optional consumable packs of 300, 500, and 1000 diamonds (`diamonds_300`, `diamonds_500`, and `diamonds_1000`). The in-game Shop shows the ones available on your device, at the price set by your app store.
+The game offers optional consumable packs of 300, 500, and 1000 diamonds (`diamonds_300`, `diamonds_500`, and `diamonds_1000`). The in-game Shop shows the ones available on your device, at the price set by your app store. **Diamonds and Remove ads are not sold on iOS yet:** there, diamonds are earned by playing and with optional videos.
 
 It also offers **Remove ads** (`remove_ads`), a one-time, non-consumable purchase that removes the full-screen ads and includes 2,000 diamonds, delivered only once. Rewarded videos remain available if you choose to watch them. You can recover it with the restore purchases option in the Shop.
 
@@ -206,7 +206,7 @@ Arcaelas Insiders, LLC does not sell personal data. Technical and gameplay data 
 
 ## Data retention and deletion
 
-Your local progress remains on your device while the app is installed. The in-game option **Delete my data** erases the game from the device and unlinks it, but it does **not** delete the copy saved in Google Play Games or iCloud, which is deleted from your Google or Apple account. The steps for both are on our [data deletion page](../deletion/).
+Your local progress remains on your device while the app is installed. The in-game option **Delete my data** erases the game from the device and unlinks it, but it does **not** delete the copy saved in Google Play Games or iCloud, which is deleted from your Google or Apple account. This applies since version 1.8.0; in earlier versions, that option also deletes the cloud copy. The steps for both are on our [data deletion page](../deletion/).
 
 ## Children's privacy
 

@@ -36,7 +36,7 @@ El juego la sube a la nube, la borra de tu dispositivo y vuelve al inicio; la re
 
 ### ¿Cómo borro mis datos?
 
-**Ajustes → Acerca de → Borrar mis datos** borra la partida de tu dispositivo y lo desvincula. La copia de Google Play Juegos o de iCloud se conserva; los pasos para eliminarla están en la [página de eliminación de datos](../deletion/).
+**Ajustes → Acerca de → Borrar mis datos** borra la partida de tu dispositivo y lo desvincula. Desde la versión 1.8.0, la copia de Google Play Juegos o de iCloud se conserva (en versiones anteriores, esta opción también la borra); los pasos para eliminarla están en la [página de eliminación de datos](../deletion/).
 
 ### ¿Cómo apago los avisos?
 
@@ -44,7 +44,7 @@ En **Ajustes → Notificaciones** del juego, o en los ajustes de notificaciones 
 
 ### ¿El juego tiene compras o anuncios?
 
-La Arepera es gratuita en Android y iOS. Incluye compras integradas opcionales: paquetes de 300, 500 y 1000 diamantes y **Eliminar anuncios**, una compra única que quita los anuncios de pantalla completa e incluye 2000 diamantes. Son procesadas por Google Play Billing o Apple StoreKit; la Tienda muestra los que están disponibles en tu dispositivo. También tiene anuncios de Google AdMob: videos con recompensa, que solo aparecen cuando tú decides verlos, y anuncios de pantalla completa, que aparecen cada cierto tiempo de juego y pueden aparecer al abrir un local nuevo.
+La Arepera es gratuita en Android y iOS. Incluye compras integradas opcionales: paquetes de 300, 500 y 1000 diamantes y **Eliminar anuncios**, una compra única que quita los anuncios de pantalla completa e incluye 2000 diamantes. Son procesadas por Google Play Billing o Apple StoreKit; la Tienda muestra los que están disponibles en tu dispositivo. **En iOS todavía no se venden diamantes ni Eliminar anuncios:** allí los diamantes se ganan jugando y con videos opcionales. También tiene anuncios de Google AdMob: videos con recompensa, que solo aparecen cuando tú decides verlos, y anuncios de pantalla completa, que aparecen cada cierto tiempo de juego y pueden aparecer al abrir un local nuevo.
 
 ### No veo mi progreso en la nube
 
@@ -84,7 +84,7 @@ The game uploads it to the cloud, erases it from your device, and goes back to t
 
 ### How do I delete my data?
 
-**Settings → About → Delete my data** erases the game from your device and unlinks it. The copy in Google Play Games or iCloud is kept; the steps to delete it are on the [data deletion page](../deletion/).
+**Settings → About → Delete my data** erases the game from your device and unlinks it. Since version 1.8.0, the copy in Google Play Games or iCloud is kept (in earlier versions, this option also deletes it); the steps to delete it are on the [data deletion page](../deletion/).
 
 ### How do I turn off notifications?
 
@@ -92,7 +92,7 @@ In **Settings → Notifications** in the game, or in the notification settings o
 
 ### Does the game have purchases or ads?
 
-La Arepera is free on Android and iOS. It offers optional in-app purchases: packs of 300, 500, and 1000 diamonds and **Remove ads**, a one-time purchase that removes the full-screen ads and includes 2,000 diamonds. They are processed through Google Play Billing or Apple StoreKit; the Shop shows the ones available on your device. It also has Google AdMob ads: rewarded videos, shown only when you choose to watch one, and full-screen ads, which appear periodically during play and may appear when you open a new shop.
+La Arepera is free on Android and iOS. It offers optional in-app purchases: packs of 300, 500, and 1000 diamonds and **Remove ads**, a one-time purchase that removes the full-screen ads and includes 2,000 diamonds. They are processed through Google Play Billing or Apple StoreKit; the Shop shows the ones available on your device. **Diamonds and Remove ads are not sold on iOS yet:** there, diamonds are earned by playing and with optional videos. It also has Google AdMob ads: rewarded videos, shown only when you choose to watch one, and full-screen ads, which appear periodically during play and may appear when you open a new shop.
 
 ### I cannot see my cloud progress
 
