@@ -465,23 +465,29 @@
 
 <p><a href="../../">← Arcaelas Legal</a></p>
 <h1 id="politica-de-privacidad-la-arepera">Política de Privacidad — La Arepera</h1>
-<p>Vigente desde el 9 de diciembre de 2026.</p>
+<p>Vigente desde el 28 de diciembre de 2026.</p>
 <blockquote>
-<p><strong>TL;DR:</strong> La Arepera es un juego móvil (gratuito en Android y de pago único de $0.99 USD en iOS) con compras integradas opcionales de paquetes de diamantes y videos publicitarios con recompensa opcionales servidos por Google AdMob en Android y iOS. Usamos Firebase (Analytics, Crashlytics y Remote Config) para estabilidad, diagnóstico de fallos y configuración dinámica de recompensas. Si decides iniciar sesión en Google Play Juegos o Apple Game Center / iCloud, tu progreso, logros y puntajes se sincronizan en esos servicios; también puedes jugar sin iniciar sesión usando solo el almacenamiento local de tu dispositivo.</p>
+<p><strong>TL;DR:</strong> La Arepera es un juego móvil gratuito en Android y iOS, con compras integradas opcionales (paquetes de diamantes y Eliminar anuncios, que en iOS todavía no se venden) y anuncios de Google AdMob: videos con recompensa opcionales y anuncios de pantalla completa cada cierto tiempo de juego y al abrir un local nuevo. Usamos Firebase (Analytics, Crashlytics y Remote Config) para estabilidad, diagnóstico de fallos y configuración remota. Si decides vincular Google Play Juegos o Apple Game Center / iCloud, tu progreso se guarda también en ese servicio; si no, se queda solo en tu dispositivo.</p>
 </blockquote>
 <h2 id="quienes-somos">Quiénes somos</h2>
-<p>La Arepera (paquete <code>com.arcaelas.arepera</code>) es un juego móvil (gratuito en Android y de pago de $0.99 USD en iOS) publicado exclusivamente por <strong>Arcaelas Insiders, LLC</strong> (Florida, Estados Unidos). Esta política describe cómo se recopilan, usan y protegen los datos cuando juegas en Android o iOS.</p>
+<p>La Arepera (paquete <code>com.arcaelas.arepera</code>) es un juego móvil gratuito en Android y iOS, publicado exclusivamente por <strong>Arcaelas Insiders, LLC</strong> (Florida, Estados Unidos). Esta política describe cómo se recopilan, usan y protegen los datos cuando juegas en Android o iOS.</p>
 <h2 id="que-datos-recopilamos-y-que-servicios-usamos">Qué datos recopilamos y qué servicios usamos</h2>
-<p>Arcaelas Insiders, LLC no opera servidores propios de cuentas de usuario ni solicita registro propio. Para el funcionamiento del juego, la entrega de compras, los anuncios opcionales, la analítica y el guardado en la nube, utilizamos los siguientes servicios de terceros:</p>
+<p>Arcaelas Insiders, LLC no opera servidores propios de cuentas de usuario ni solicita registro propio. Para el funcionamiento del juego, la entrega de compras, los anuncios, la analítica y el guardado en la nube, utilizamos los siguientes servicios de terceros:</p>
 <h3 id="1-compras-integradas-google-play-billing-y-apple-storekit">1. Compras integradas (Google Play Billing y Apple StoreKit)</h3>
-<p>El juego ofrece paquetes consumibles opcionales de diamantes (<code>diamonds_50</code> de 50 diamantes, <code>diamonds_100</code> de 100 diamantes y <code>diamonds_300</code> de 300 diamantes).</p>
+<p>El juego ofrece paquetes consumibles opcionales de 300, 500 y 1000 diamantes (<code>diamonds_300</code>, <code>diamonds_500</code> y <code>diamonds_1000</code>). La Tienda del juego muestra los que están disponibles en tu dispositivo, con el precio que fija tu tienda de aplicaciones. <strong>En iOS todavía no se venden diamantes ni Eliminar anuncios:</strong> allí los diamantes se ganan jugando y con videos opcionales.</p>
+<p>También ofrece <strong>Eliminar anuncios</strong> (<code>remove_ads</code>), una compra única y no consumible que quita los anuncios de pantalla completa e incluye 2000 diamantes, que se entregan una sola vez. Los videos con recompensa siguen disponibles si decides verlos. Puedes recuperarla con la opción de restaurar compras de la Tienda.</p>
 <ul>
 <li>Todas las compras de bienes digitales se procesan exclusivamente a través de <strong>Google Play Billing</strong> en Android y <strong>Apple StoreKit</strong> en iOS. No se utiliza Apple Pay ni Google Pay de forma directa para bienes digitales.</li>
 <li>Arcaelas Insiders, LLC nunca recibe ni almacena datos de tarjetas bancarias ni información financiera de pago.</li>
-<li>El juego guarda localmente en tu dispositivo los tokens de compra necesarios únicamente para garantizar la entrega idempotente de los diamantes adquiridos (por ejemplo, para completar una entrega pendiente y evitar acreditaciones duplicadas).</li>
+<li>El juego guarda localmente en tu dispositivo los identificadores de las compras ya entregadas, únicamente para completar una entrega pendiente y no acreditar dos veces la misma compra.</li>
 </ul>
-<h3 id="2-anuncios-con-recompensa-google-admob-google-ump-y-apple-att">2. Anuncios con recompensa (Google AdMob, Google UMP y Apple ATT)</h3>
-<p>Tanto en Android como en iOS, el juego ofrece videos publicitarios con recompensa opcionales e iniciados únicamente por el usuario (por ejemplo, al tocar la opción correspondiente para obtener diamantes). Nunca se muestran anuncios intersticiales ni forzados sin tu solicitud.</p>
+<h3 id="2-anuncios-google-admob-google-ump-y-apple-att">2. Anuncios (Google AdMob, Google UMP y Apple ATT)</h3>
+<p>El juego muestra dos tipos de anuncios, tanto en Android como en iOS:</p>
+<ul>
+<li><strong>Videos con recompensa:</strong> son opcionales y solo aparecen cuando tocas la opción correspondiente, por ejemplo para obtener diamantes.</li>
+<li><strong>Anuncios intersticiales:</strong> son anuncios de pantalla completa que aparecen cada cierto tiempo de juego, tras una cuenta regresiva, y que también pueden aparecer al abrir un local nuevo, sin que los solicites. Puedes cerrarlos y no dan recompensa. Dejan de mostrarse con la compra <strong>Eliminar anuncios</strong>.</li>
+</ul>
+<p>Sobre ambos:</p>
 <ul>
 <li>Los anuncios son servidos por <strong>Google AdMob</strong>. Para mostrarlos, limitar su frecuencia, medir su rendimiento y prevenir el fraude, Google puede recopilar y tratar el identificador de publicidad del dispositivo, la dirección IP (de la cual se deriva una ubicación aproximada), datos del dispositivo y de la aplicación (modelo, sistema operativo, idioma, diagnósticos) e interacciones con los anuncios.</li>
 <li>Donde la ley lo exige, el juego solicita tu consentimiento previo mediante el formulario <strong>Google UMP (User Messaging Platform)</strong> antes de cargar anuncios.</li>
@@ -492,36 +498,43 @@
 <h3 id="3-analitica-diagnostico-y-configuracion-remota-firebase">3. Analítica, diagnóstico y configuración remota (Firebase)</h3>
 <p>Utilizamos servicios de <strong>Firebase</strong> (Google LLC) para mantener y mejorar la estabilidad del juego:</p>
 <ul>
-<li><strong>Firebase Analytics:</strong> registra eventos agregados de uso y jugabilidad para comprender el rendimiento general de la aplicación.</li>
+<li><strong>Firebase Analytics:</strong> registra, con un identificador de la instalación, eventos de uso y jugabilidad, como los niveles alcanzados, el tiempo de juego, las ofertas y los paquetes de diamantes adquiridos, para comprender el rendimiento general de la aplicación.</li>
 <li><strong>Firebase Crashlytics:</strong> recopila informes técnicos de errores y cierres inesperados (trazas de pila, modelo de dispositivo, versión del sistema operativo y estado de la app en el momento del fallo) para diagnosticar y corregir problemas.</li>
-<li><strong>Firebase Remote Config:</strong> descarga parámetros de configuración remota, como límites dinámicos de recompensas, sin recopilar datos personales identificables.</li>
+<li><strong>Firebase Remote Config:</strong> descarga parámetros de configuración remota, como los diamantes que puede dar un video, los paquetes en venta y los anuncios activos, sin recopilar datos personales identificables.</li>
 </ul>
 <h3 id="4-guardado-en-la-nube-y-servicios-de-juego-google-play-juegos-y-apple-game-center-icloud">4. Guardado en la nube y servicios de juego (Google Play Juegos y Apple Game Center / iCloud)</h3>
-<p>El inicio de sesión es completamente opcional. Si decides iniciar sesión:</p>
+<p>Vincular tu partida es completamente opcional. Si decides hacerlo:</p>
 <ul>
-<li><strong>Android:</strong> <strong>Google Play Games Services</strong> sincroniza tu progreso en la nube, logros y tablas de clasificación.</li>
-<li><strong>iOS:</strong> <strong>Apple Game Center</strong> sincroniza tus logros y tablas de clasificación, y <strong>iCloud Saved Games</strong> sincroniza tu progreso en la nube.</li>
+<li><strong>Android:</strong> <strong>Google Play Games Services</strong> te identifica como jugador y guarda una copia de tu progreso en la nube.</li>
+<li><strong>iOS:</strong> <strong>Apple Game Center</strong> te identifica como jugador, e <strong>iCloud</strong> guarda una copia de tu progreso.</li>
 </ul>
-<p>Esos servicios reciben tu identificador de jugador, nombre público de jugador, progreso, logros y puntajes bajo la <a href="https://policies.google.com/privacy?hl=es">Política de Privacidad de Google</a> y la <a href="https://www.apple.com/legal/privacy/es/">Política de Privacidad de Apple</a>. Si prefieres no iniciar sesión, el juego funciona en modo local sin conexión guardando tu progreso únicamente en el almacenamiento local del dispositivo (<code>Preferences</code>).</p>
+<p>El juego lee de esos servicios tu identificador y tu nombre público de jugador para mostrar la cuenta vinculada, y les envía tu progreso, bajo la <a href="https://policies.google.com/privacy?hl=es">Política de Privacidad de Google</a> y la <a href="https://www.apple.com/legal/privacy/es/">Política de Privacidad de Apple</a>. El juego no usa logros ni tablas de clasificación.</p>
+<p>Si en la nube hay una partida distinta de la de tu dispositivo, el juego te pregunta cuál conservar antes de reemplazarla. Si <strong>desvinculas</strong> tu partida, el juego la sube a la nube y después la borra de tu dispositivo; si no puede subirla, no borra nada y sigue vinculada. Mientras no confirma que la copia ya está en la nube, guarda en tu dispositivo hasta tres copias de seguridad de las partidas que salieron de él, para que puedas recuperarlas.</p>
+<p>Si prefieres no vincular tu partida, el juego funciona sin conexión y guarda tu progreso únicamente en el almacenamiento local del dispositivo.</p>
+<h3 id="5-avisos-en-tu-dispositivo">5. Avisos en tu dispositivo</h3>
+<p>Si lo permites, el juego muestra avisos cuando está cerrado: obras terminadas, tareas nuevas, recompensas por vencer y recordatorios para volver a jugar. Los programa tu propio dispositivo: no usamos un servicio de notificaciones externo ni se envía ningún dato para mostrarlos. Puedes apagarlos en los ajustes del juego o en los del sistema.</p>
 <h2 id="datos-almacenados-localmente-en-tu-dispositivo">Datos almacenados localmente en tu dispositivo</h2>
-<p>El juego guarda en el almacenamiento local de la aplicación (<code>Preferences</code>):</p>
+<p>El juego guarda en el almacenamiento local de la aplicación (una base de datos y las preferencias):</p>
 <ul>
 <li>Tu progreso de partida: dinero, nivel, construcciones de cada local, mejoras, empleados contratados y sus niveles.</li>
-<li>Tus ajustes de sonido, música y vibración.</li>
-<li>Tokens locales de compras integradas para entrega idempotente.</li>
-<li>Logros y puntajes pendientes de sincronizar cuando juegas sin conexión.</li>
+<li>Una copia de respaldo local de esa partida y, si la vinculaste, hasta tres copias de partidas que salieron del dispositivo.</li>
+<li>Tus ajustes de sonido, música, vibración, idioma y avisos.</li>
+<li>Los identificadores de las compras ya entregadas.</li>
 </ul>
+<p>Esta información <strong>no</strong> entra en las copias de seguridad automáticas del sistema: ni en la copia de seguridad de Android ni en el respaldo de iCloud. Si cambias de dispositivo o desinstalas el juego, solo puedes recuperar tu progreso si lo habías vinculado con Google Play Juegos o iCloud.</p>
 <h2 id="permisos-del-sistema">Permisos del sistema</h2>
 <ul>
-<li><strong>Internet y estado de la red:</strong> para compras integradas, anuncios opcionales, analítica/diagnóstico con Firebase y sincronización opcional en la nube.</li>
-<li><strong>Identificador de publicidad / Rastreo (ATT en iOS):</strong> únicamente para anuncios con recompensa opcionales de Google AdMob, sujeto a tu consentimiento mediante Google UMP y/o Apple ATT.</li>
+<li><strong>Internet y estado de la red:</strong> para compras integradas, anuncios, analítica y diagnóstico con Firebase, comprobar si hay conexión y guardar tu partida en la nube si la vinculaste.</li>
+<li><strong>Identificador de publicidad / Rastreo (ATT en iOS):</strong> para los anuncios de Google AdMob, su medición y la analítica de Firebase, sujeto a tu consentimiento mediante Google UMP y/o Apple ATT.</li>
+<li><strong>Notificaciones:</strong> para los avisos descritos arriba; el sistema te pide permiso y puedes negarlo.</li>
+<li><strong>Inicio del dispositivo (Android):</strong> para volver a programar esos avisos después de reiniciarlo.</li>
 <li><strong>Vibración:</strong> para retroalimentación háptica durante el juego.</li>
 </ul>
-<p>El juego no accede a contactos, fotos, cámara, micrófono ni ubicación precisa.</p>
+<p>El juego no accede a contactos, fotos, cámara, micrófono ni a la ubicación de tu dispositivo.</p>
 <h2 id="comparticion-con-terceros">Compartición con terceros</h2>
 <p>Arcaelas Insiders, LLC no vende datos personales. Los datos técnicos o de juego mencionados se comparten únicamente con los proveedores necesarios para operar dichas funciones: Google LLC (Google Play Billing, Google Play Games Services, Google AdMob / UMP y Firebase) y Apple Inc. (Apple StoreKit, Game Center e iCloud).</p>
 <h2 id="retencion-y-eliminacion-de-datos">Retención y eliminación de datos</h2>
-<p>Tu progreso local permanece en tu dispositivo mientras la app esté instalada. Puedes eliminar tanto los datos locales como los datos sincronizados en Google Play Juegos o Apple Game Center / iCloud siguiendo las instrucciones detalladas en la <a href="../deletion/">página de eliminación de datos</a>.</p>
+<p>Tu progreso local permanece en tu dispositivo mientras la app esté instalada. La opción <strong>Borrar mis datos</strong> del juego borra la partida del dispositivo y la desvincula, pero <strong>no</strong> borra la copia guardada en Google Play Juegos o iCloud, que se elimina desde tu cuenta de Google o de Apple. Así funciona desde la versión 1.8.0; en versiones anteriores, esa opción también borra la copia de la nube. Los pasos para ambas están en la <a href="../deletion/">página de eliminación de datos</a>.</p>
 <h2 id="menores-de-edad">Menores de edad</h2>
 <p>El juego es apto para todo público, pero no está dirigido a menores de 13 años. Arcaelas Insiders, LLC no recopila deliberadamente datos personales de menores de edad.</p>
 <h2 id="cambios-a-esta-politica">Cambios a esta política</h2>
@@ -532,23 +545,29 @@
 <p>Para cualquier consulta sobre privacidad: <a href="mailto:com.arcaelas.arepera@arcaelas.com">com.arcaelas.arepera@arcaelas.com</a>.</p>
 <hr />
 <h1 id="privacy-policy-la-arepera">Privacy Policy — La Arepera</h1>
-<p>Effective December 9, 2026.</p>
+<p>Effective December 28, 2026.</p>
 <blockquote>
-<p><strong>TL;DR:</strong> La Arepera is a mobile game (free to download on Android and $0.99 USD on iOS) with optional diamond pack in-app purchases and optional user-initiated rewarded video ads served by Google AdMob on Android and iOS. We use Firebase (Analytics, Crashlytics, and Remote Config) for stability, crash diagnostics, and dynamic reward limits. If you choose to sign in to Google Play Games Services or Apple Game Center / iCloud, your progress, achievements, and scores sync with those services; you can also play without signing in using local-only storage on your device.</p>
+<p><strong>TL;DR:</strong> La Arepera is a mobile game, free on Android and iOS, with optional in-app purchases (diamond packs and Remove ads, not sold on iOS yet) and ads served by Google AdMob: optional rewarded videos and full-screen ads periodically during play and when you open a new shop. We use Firebase (Analytics, Crashlytics, and Remote Config) for stability, crash diagnostics, and remote configuration. If you choose to link Google Play Games or Apple Game Center / iCloud, your progress is also saved in that service; otherwise it stays only on your device.</p>
 </blockquote>
 <h2 id="who-we-are">Who we are</h2>
-<p>La Arepera (package <code>com.arcaelas.arepera</code>) is a mobile game (free on Android and $0.99 USD on iOS) published exclusively by <strong>Arcaelas Insiders, LLC</strong> (Florida, United States). This policy explains how data is collected, used, and protected when you play on Android or iOS.</p>
+<p>La Arepera (package <code>com.arcaelas.arepera</code>) is a mobile game, free on Android and iOS, published exclusively by <strong>Arcaelas Insiders, LLC</strong> (Florida, United States). This policy explains how data is collected, used, and protected when you play on Android or iOS.</p>
 <h2 id="what-data-we-collect-and-services-we-use">What data we collect and services we use</h2>
-<p>Arcaelas Insiders, LLC does not operate proprietary user-account servers and does not require you to register a proprietary account. To run the game, deliver purchases, serve optional ads, collect diagnostics, and support cloud saves, we use the following third-party services:</p>
+<p>Arcaelas Insiders, LLC does not operate proprietary user-account servers and does not require you to register a proprietary account. To run the game, deliver purchases, serve ads, collect diagnostics, and support cloud saves, we use the following third-party services:</p>
 <h3 id="1-in-app-purchases-google-play-billing-and-apple-storekit">1. In-app purchases (Google Play Billing and Apple StoreKit)</h3>
-<p>The game offers optional consumable diamond packs (<code>diamonds_50</code> for 50 diamonds, <code>diamonds_100</code> for 100 diamonds, and <code>diamonds_300</code> for 300 diamonds).</p>
+<p>The game offers optional consumable packs of 300, 500, and 1000 diamonds (<code>diamonds_300</code>, <code>diamonds_500</code>, and <code>diamonds_1000</code>). The in-game Shop shows the ones available on your device, at the price set by your app store. <strong>Diamonds and Remove ads are not sold on iOS yet:</strong> there, diamonds are earned by playing and with optional videos.</p>
+<p>It also offers <strong>Remove ads</strong> (<code>remove_ads</code>), a one-time, non-consumable purchase that removes the full-screen ads and includes 2,000 diamonds, delivered only once. Rewarded videos remain available if you choose to watch them. You can recover it with the restore purchases option in the Shop.</p>
 <ul>
 <li>All digital goods purchases are processed exclusively through <strong>Google Play Billing</strong> on Android and <strong>Apple StoreKit</strong> on iOS. Apple Pay and Google Pay are not used directly for digital goods.</li>
 <li>Arcaelas Insiders, LLC never receives or stores payment card details or financial payment credentials.</li>
-<li>The game stores local purchase tokens on your device solely for idempotent delivery of purchased diamonds (to complete pending deliveries and prevent duplicate grants).</li>
+<li>The game stores on your device the identifiers of purchases already delivered, solely to complete pending deliveries and avoid granting the same purchase twice.</li>
 </ul>
-<h3 id="2-rewarded-video-ads-google-admob-google-ump-and-apple-att">2. Rewarded video ads (Google AdMob, Google UMP, and Apple ATT)</h3>
-<p>On both Android and iOS, the game offers optional, user-initiated rewarded video ads (shown only when you choose to watch an ad in exchange for in-game diamonds). No forced or unprompted interstitial ads are displayed.</p>
+<h3 id="2-ads-google-admob-google-ump-and-apple-att">2. Ads (Google AdMob, Google UMP, and Apple ATT)</h3>
+<p>The game shows two kinds of ads on both Android and iOS:</p>
+<ul>
+<li><strong>Rewarded videos:</strong> they are optional and appear only when you tap the corresponding option, for example to get diamonds.</li>
+<li><strong>Interstitial ads:</strong> full-screen ads that appear periodically during play, after a countdown, and that may also appear when you open a new shop, without you requesting them. You can close them, and they give no reward. They stop with the <strong>Remove ads</strong> purchase.</li>
+</ul>
+<p>For both kinds:</p>
 <ul>
 <li>Ads are served by <strong>Google AdMob</strong>. To serve ads, cap frequency, measure performance, and prevent fraud, Google may collect and process your device advertising identifier, IP address (used to infer approximate location), device and app metadata (model, operating system, language, diagnostics), and ad interactions.</li>
 <li>Where legally required, the game requests your consent through <strong>Google UMP (User Messaging Platform)</strong> before requesting ads.</li>
@@ -559,36 +578,43 @@
 <h3 id="3-analytics-diagnostics-and-remote-configuration-firebase">3. Analytics, diagnostics, and remote configuration (Firebase)</h3>
 <p>We use <strong>Firebase</strong> services (Google LLC) to maintain and improve game stability:</p>
 <ul>
-<li><strong>Firebase Analytics:</strong> records aggregated usage and gameplay events to understand overall app performance.</li>
+<li><strong>Firebase Analytics:</strong> records, with an installation identifier, usage and gameplay events, such as levels reached, playing time, and the offers and diamond packs acquired, to understand overall app performance.</li>
 <li><strong>Firebase Crashlytics:</strong> collects technical crash reports (stack traces, device model, OS version, and app state at the time of a crash) to diagnose and fix errors.</li>
-<li><strong>Firebase Remote Config:</strong> fetches remote configuration parameters, such as dynamic reward limits, without collecting personally identifiable information.</li>
+<li><strong>Firebase Remote Config:</strong> fetches remote configuration parameters, such as the diamonds a video can give, the packs on sale, and the active ads, without collecting personally identifiable information.</li>
 </ul>
 <h3 id="4-cloud-save-and-game-services-google-play-games-services-and-apple-game-center-icloud">4. Cloud save and game services (Google Play Games Services and Apple Game Center / iCloud)</h3>
-<p>Signing in is completely optional. If you choose to sign in:</p>
+<p>Linking your game is completely optional. If you choose to do it:</p>
 <ul>
-<li><strong>Android:</strong> <strong>Google Play Games Services</strong> syncs your cloud save progress, achievements, and leaderboards.</li>
-<li><strong>iOS:</strong> <strong>Apple Game Center</strong> syncs your achievements and leaderboards, and <strong>iCloud Saved Games</strong> syncs your cloud save progress.</li>
+<li><strong>Android:</strong> <strong>Google Play Games Services</strong> identifies you as a player and keeps a copy of your progress in the cloud.</li>
+<li><strong>iOS:</strong> <strong>Apple Game Center</strong> identifies you as a player, and <strong>iCloud</strong> keeps a copy of your progress.</li>
 </ul>
-<p>These services receive your player ID, public player name, progress, achievements, and scores under <a href="https://policies.google.com/privacy">Google's Privacy Policy</a> and <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>. If you prefer not to sign in, offline local-only storage (<code>Preferences</code>) remains available on your device.</p>
+<p>The game reads your player ID and public player name from these services to show the linked account, and sends them your progress, under <a href="https://policies.google.com/privacy">Google's Privacy Policy</a> and <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>. The game does not use achievements or leaderboards.</p>
+<p>If the cloud holds a game different from the one on your device, the game asks you which one to keep before replacing it. If you <strong>unlink</strong> your game, it is uploaded to the cloud and then erased from your device; if it cannot be uploaded, nothing is erased and it stays linked. Until it confirms that the copy is in the cloud, the game keeps on your device up to three safety copies of the games that left it, so you can get them back.</p>
+<p>If you prefer not to link your game, it works offline and keeps your progress only in the local storage of your device.</p>
+<h3 id="5-notifications-on-your-device">5. Notifications on your device</h3>
+<p>If you allow it, the game shows notifications while it is closed: finished works, new tasks, rewards about to expire, and reminders to come back and play. Your own device schedules them: we do not use an external notification service, and no data is sent to show them. You can turn them off in the game settings or in the system settings.</p>
 <h2 id="data-stored-locally-on-your-device">Data stored locally on your device</h2>
-<p>The game stores the following in local app storage (<code>Preferences</code>):</p>
+<p>The game stores the following in local app storage (a database and the preferences):</p>
 <ul>
 <li>Your game progress: cash, level, shop buildings, upgrades, hired employees, and their levels.</li>
-<li>Your sound, music, and vibration settings.</li>
-<li>Local purchase tokens for idempotent delivery.</li>
-<li>Pending achievements and scores while playing offline.</li>
+<li>A local backup copy of that game and, if you linked it, up to three copies of games that left the device.</li>
+<li>Your sound, music, vibration, language, and notification settings.</li>
+<li>The identifiers of purchases already delivered.</li>
 </ul>
+<p>This information is <strong>not</strong> included in automatic system backups: neither Android backup nor iCloud Backup. If you change devices or uninstall the game, you can recover your progress only if you had linked it with Google Play Games or iCloud.</p>
 <h2 id="system-permissions">System permissions</h2>
 <ul>
-<li><strong>Internet and network state:</strong> used for in-app purchases, optional rewarded ads, Firebase analytics/diagnostics, and optional cloud sync.</li>
-<li><strong>Advertising ID / Tracking (ATT on iOS):</strong> used solely for optional Google AdMob rewarded ads, subject to your consent via Google UMP and/or Apple ATT.</li>
+<li><strong>Internet and network state:</strong> used for in-app purchases, ads, Firebase analytics and diagnostics, checking the connection, and saving your game to the cloud if you linked it.</li>
+<li><strong>Advertising ID / Tracking (ATT on iOS):</strong> used for Google AdMob ads, their measurement, and Firebase analytics, subject to your consent via Google UMP and/or Apple ATT.</li>
+<li><strong>Notifications:</strong> used for the notifications described above; the system asks for your permission and you can decline.</li>
+<li><strong>Device startup (Android):</strong> used to schedule those notifications again after a restart.</li>
 <li><strong>Vibration:</strong> used for haptic feedback during gameplay.</li>
 </ul>
-<p>The game does not access your contacts, photos, camera, microphone, or precise location.</p>
+<p>The game does not access your contacts, photos, camera, microphone, or device location.</p>
 <h2 id="third-party-sharing">Third-party sharing</h2>
 <p>Arcaelas Insiders, LLC does not sell personal data. Technical and gameplay data described above is shared only with the providers required to operate those features: Google LLC (Google Play Billing, Google Play Games Services, Google AdMob / UMP, and Firebase) and Apple Inc. (Apple StoreKit, Game Center, and iCloud).</p>
 <h2 id="data-retention-and-deletion">Data retention and deletion</h2>
-<p>Your local progress remains on your device while the app is installed. You can delete both local storage and data synced to Google Play Games Services or Apple Game Center / iCloud by following the step-by-step instructions on our <a href="../deletion/">data deletion page</a>.</p>
+<p>Your local progress remains on your device while the app is installed. The in-game option <strong>Delete my data</strong> erases the game from the device and unlinks it, but it does <strong>not</strong> delete the copy saved in Google Play Games or iCloud, which is deleted from your Google or Apple account. This applies since version 1.8.0; in earlier versions, that option also deletes the cloud copy. The steps for both are on our <a href="../deletion/">data deletion page</a>.</p>
 <h2 id="childrens-privacy">Children's privacy</h2>
 <p>The game is suitable for general audiences, but is not directed to children under 13. Arcaelas Insiders, LLC does not knowingly collect personal data from children.</p>
 <h2 id="changes-to-this-policy">Changes to this policy</h2>
