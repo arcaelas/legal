@@ -6,7 +6,7 @@ title: Términos y Condiciones — La Arepera
 
 # Términos y Condiciones — La Arepera
 
-Vigentes desde el 28 de diciembre de 2026.
+Vigentes desde el 29 de diciembre de 2026.
 
 Estos términos regulan el uso de La Arepera (paquete `com.arcaelas.arepera`), un juego móvil gratuito en Android y iOS, publicado exclusivamente por **Arcaelas Insiders, LLC** (Florida, Estados Unidos). Al descargar, instalar o usar el juego, aceptas estos términos. Si no estás de acuerdo, no lo uses.
 
@@ -30,7 +30,7 @@ La Arepera es gratuita en Android y iOS y muestra anuncios de Google AdMob. Los 
 
 ## Compras integradas
 
-El juego incluye compras integradas opcionales: paquetes consumibles de 300, 500 y 1000 diamantes (`diamonds_300`, `diamonds_500` y `diamonds_1000`) y **Eliminar anuncios** (`remove_ads`), una compra única y no consumible que quita los anuncios de pantalla completa e incluye 2000 diamantes, que se entregan una sola vez. La Tienda del juego muestra los que están disponibles en tu dispositivo, con el precio de tu tienda de aplicaciones. **En iOS todavía no se venden diamantes ni Eliminar anuncios:** allí los diamantes se ganan jugando y con videos opcionales.
+El juego incluye compras integradas opcionales: paquetes consumibles de 100, 300, 500 y 1000 diamantes (`diamonds_100`, `diamonds_300`, `diamonds_500` y `diamonds_1000`) y **Eliminar anuncios** (`remove_ads`), una compra única y no consumible que quita los anuncios de pantalla completa e incluye 2000 diamantes, que se entregan una sola vez. La Tienda del juego muestra los que están disponibles en tu dispositivo, con el precio de tu tienda de aplicaciones. **En iOS todavía no se venden diamantes ni Eliminar anuncios:** allí los diamantes se ganan jugando y con videos opcionales.
 
 - Todas las compras de bienes digitales se procesan exclusivamente mediante **Google Play Billing** (Android) y **Apple StoreKit** (iOS). No se acepta Apple Pay ni Google Pay de forma directa para bienes digitales.
 - Arcaelas Insiders, LLC nunca recibe ni almacena datos de tarjetas de pago. El juego guarda en el dispositivo los identificadores de las compras ya entregadas únicamente para no acreditarlas dos veces.
@@ -85,7 +85,7 @@ Para cualquier consulta sobre estos términos: [com.arcaelas.arepera@arcaelas.co
 
 # Terms and Conditions — La Arepera
 
-Effective December 28, 2026.
+Effective December 29, 2026.
 
 These terms govern the use of La Arepera (package `com.arcaelas.arepera`), a mobile game, free on Android and iOS, published exclusively by **Arcaelas Insiders, LLC** (Florida, United States). By downloading, installing, or using the game, you accept these terms. If you do not agree, do not use it.
 
@@ -109,7 +109,7 @@ La Arepera is free on Android and iOS and shows Google AdMob ads. Rewarded video
 
 ## In-app purchases
 
-The game includes optional in-app purchases: consumable packs of 300, 500, and 1000 diamonds (`diamonds_300`, `diamonds_500`, and `diamonds_1000`) and **Remove ads** (`remove_ads`), a one-time, non-consumable purchase that removes the full-screen ads and includes 2,000 diamonds, delivered only once. The in-game Shop shows the ones available on your device, at the price of your app store. **Diamonds and Remove ads are not sold on iOS yet:** there, diamonds are earned by playing and with optional videos.
+The game includes optional in-app purchases: consumable packs of 100, 300, 500, and 1000 diamonds (`diamonds_100`, `diamonds_300`, `diamonds_500`, and `diamonds_1000`) and **Remove ads** (`remove_ads`), a one-time, non-consumable purchase that removes the full-screen ads and includes 2,000 diamonds, delivered only once. The in-game Shop shows the ones available on your device, at the price of your app store. **Diamonds and Remove ads are not sold on iOS yet:** there, diamonds are earned by playing and with optional videos.
 
 - All digital goods purchases are processed exclusively through **Google Play Billing** (Android) and **Apple StoreKit** (iOS). Apple Pay and Google Pay are not accepted directly for digital goods.
 - Arcaelas Insiders, LLC never receives or stores payment card data. The game stores on the device the identifiers of purchases already delivered solely to avoid granting them twice.

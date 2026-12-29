@@ -44,7 +44,7 @@ En **Ajustes → Notificaciones** del juego, o en los ajustes de notificaciones 
 
 ### ¿El juego tiene compras o anuncios?
 
-La Arepera es gratuita en Android y iOS. Incluye compras integradas opcionales: paquetes de 300, 500 y 1000 diamantes y **Eliminar anuncios**, una compra única que quita los anuncios de pantalla completa e incluye 2000 diamantes. Son procesadas por Google Play Billing o Apple StoreKit; la Tienda muestra los que están disponibles en tu dispositivo. **En iOS todavía no se venden diamantes ni Eliminar anuncios:** allí los diamantes se ganan jugando y con videos opcionales. También tiene anuncios de Google AdMob: videos con recompensa, que solo aparecen cuando tú decides verlos, y anuncios de pantalla completa, que aparecen cada cierto tiempo de juego y pueden aparecer al abrir un local nuevo.
+La Arepera es gratuita en Android y iOS. Incluye compras integradas opcionales: paquetes de 100, 300, 500 y 1000 diamantes y **Eliminar anuncios**, una compra única que quita los anuncios de pantalla completa e incluye 2000 diamantes. Son procesadas por Google Play Billing o Apple StoreKit; la Tienda muestra los que están disponibles en tu dispositivo. **En iOS todavía no se venden diamantes ni Eliminar anuncios:** allí los diamantes se ganan jugando y con videos opcionales. También tiene anuncios de Google AdMob: videos con recompensa, que solo aparecen cuando tú decides verlos, y anuncios de pantalla completa, que aparecen cada cierto tiempo de juego y pueden aparecer al abrir un local nuevo.
 
 ### No veo mi progreso en la nube
 
@@ -92,7 +92,7 @@ In **Settings → Notifications** in the game, or in the notification settings o
 
 ### Does the game have purchases or ads?
 
-La Arepera is free on Android and iOS. It offers optional in-app purchases: packs of 300, 500, and 1000 diamonds and **Remove ads**, a one-time purchase that removes the full-screen ads and includes 2,000 diamonds. They are processed through Google Play Billing or Apple StoreKit; the Shop shows the ones available on your device. **Diamonds and Remove ads are not sold on iOS yet:** there, diamonds are earned by playing and with optional videos. It also has Google AdMob ads: rewarded videos, shown only when you choose to watch one, and full-screen ads, which appear periodically during play and may appear when you open a new shop.
+La Arepera is free on Android and iOS. It offers optional in-app purchases: packs of 100, 300, 500, and 1000 diamonds and **Remove ads**, a one-time purchase that removes the full-screen ads and includes 2,000 diamonds. They are processed through Google Play Billing or Apple StoreKit; the Shop shows the ones available on your device. **Diamonds and Remove ads are not sold on iOS yet:** there, diamonds are earned by playing and with optional videos. It also has Google AdMob ads: rewarded videos, shown only when you choose to watch one, and full-screen ads, which appear periodically during play and may appear when you open a new shop.
 
 ### I cannot see my cloud progress
 
