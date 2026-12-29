@@ -6,7 +6,7 @@ title: Política de Privacidad — Las arepas: Rush
 
 # Política de Privacidad — Las arepas: Rush
 
-Vigente desde el 21 de diciembre de 2026.
+Vigente desde el 29 de diciembre de 2026.
 
 > **TL;DR:** Las arepas: Rush es un juego móvil gratuito con compras integradas opcionales no consumibles (`infinite_lives`, `premium` y `premium_upgrade`) y anuncios (intersticiales entre niveles y videos con recompensa opcionales para pistas) servidos por Google AdMob. Usamos Firebase (Analytics, Crashlytics y Remote Config) para estabilidad, diagnóstico de fallos y configuración remota. Si decides iniciar sesión en Google Play Juegos, tu progreso se respalda en la nube; también puedes jugar sin iniciar sesión usando solo el almacenamiento local de tu dispositivo.
 
@@ -50,7 +50,7 @@ El inicio de sesión en **Google Play Games Services** es completamente opcional
 
 ## Datos almacenados localmente en tu dispositivo
 
-El juego guarda únicamente en el almacenamiento local de tu dispositivo (`SQLite` y `SharedPreferences`):
+El juego guarda en el almacenamiento local de tu dispositivo (`SQLite` y `SharedPreferences`):
 
 - Tu progreso de niveles, puntuaciones, estrellas y recetas descubiertas.
 - Tus vidas disponibles y tiempos de recuperación.
@@ -93,7 +93,7 @@ Para cualquier consulta sobre privacidad: [com.arcaelas.areparush@arcaelas.com](
 
 # Privacy Policy — Las arepas: Rush
 
-Effective December 21, 2026.
+Effective December 29, 2026.
 
 > **TL;DR:** Las arepas: Rush is a free mobile game with optional non-consumable in-app purchases (`infinite_lives`, `premium`, and `premium_upgrade`) and ads (interstitials after completing levels and optional user-initiated rewarded videos for hints) served by Google AdMob. We use Firebase (Analytics, Crashlytics, and Remote Config) for stability, crash diagnostics, and remote configuration. If you choose to sign in to Google Play Games Services, your progress syncs to the cloud; you can also play offline using local device storage.
 
@@ -137,7 +137,7 @@ Signing in to **Google Play Games Services** is completely optional. If you sign
 
 ## Data stored locally on your device
 
-The game stores only in local device storage (`SQLite` and `SharedPreferences`):
+The game stores in local device storage (`SQLite` and `SharedPreferences`):
 
 - Your level progress, scores, stars, and discovered recipes.
 - Your available lives and recovery timers.
